@@ -1,0 +1,263 @@
+{
+ "title": "薄膜の進化と木の衛星",
+ "opening": [
+  {
+   "say": "おはようございます、ラディです。十二月一日、火曜日の朝のサイエンスニュースです。",
+   "show": "おはようございます、ラディです。"
+  },
+  {
+   "say": "今日は、はくまくや半導体、電子の流れ、そして木の衛星の話をお届けします。",
+   "show": "12/1(火) 薄膜・半導体・電子・木の衛星"
+  }
+ ],
+ "news": [
+  {
+   "label": "鉄白金薄膜、磁化の減衰を40%高める",
+   "points": [
+    "NIMSとWDの共同研究",
+    "ネオジム添加で減衰が約40%増",
+    "高温でも安定なHDD材料へ"
+   ],
+   "details": [
+    "NIMSとWDは、熱アシスト磁気記録（HAMR）向けの鉄白金（FePt）薄膜について、フェムト秒レーザーを使った全光学の時間分解測定で、室温からキュリー温度近くまでの磁化ダイナミクスを定量評価した。",
+    "ネオジム（Nd）の添加で磁気減衰が約40%増え、Ndは結晶内ではなく界面付近に集まることが分かった。",
+    "今後は数nmのFePt粒子からなるナノグラニュラ媒体への展開を目指す。"
+   ],
+   "url": "https://techxplore.com/news/2026-11-high-temperature-magnetization-dynamics-route.html",
+   "lines": [
+    {
+     "say": "物材機構とダブリュー・ディーが、鉄白金のはくまくを調べ、ネオジムを加えると、磁化の減衰がおよそ四割大きくなることを確かめました。",
+     "show": "FePt薄膜、Nd添加で減衰+40%"
+    },
+    {
+     "say": "レーザーで熱する記録方式では、熱による書き込みミスが課題で、この成果は大容量ハードディスクの材料設計に役立ちます。",
+     "show": "HAMR向けHDD材料の設計に前進"
+    }
+   ],
+   "link": {
+    "url": "https://techxplore.com/news/2026-11-high-temperature-magnetization-dynamics-route.html",
+    "title": "High-temperature magnetization dynamics open a new route to HDD materials design",
+    "site": "Tech Xplore",
+    "description": "NIMSとWDがFePt薄膜の高温磁化ダイナミクスを定量評価し、ネオジム添加で減衰が約40%増えることを報告した。"
+   }
+  },
+  {
+   "label": "レーザー1回で酸化物半導体が高速・安定に",
+   "points": [
+    "DGIST、局所レーザーアニール",
+    "接触抵抗59%減、しきい値変動83%減",
+    "次世代メモリ2T0C DRAMへ"
+   ],
+   "details": [
+    "DGISTのクォン教授らは、金属ゲート上からレーザーを当てる局所レーザーアニールで、IGZO薄膜トランジスタのチャネル欠陥と電極接触を同時に改善した。",
+    "接触抵抗は約59%減、長時間の電圧ストレスによるしきい値電圧の変動は約83%減り、電子移動度37.9 cm2/Vsと安定なしきい値0.27 Vを両立した。",
+    "2T0C DRAMの読み出し実験では、0と1の電流比が10万倍以上で1万秒以上安定した。"
+   ],
+   "url": "https://www.nanowerk.com/nanotechnology-news3/newsid=70695.php",
+   "lines": [
+    {
+     "say": "韓国の研究チームは、レーザーを一度当てるだけで、酸化物半導体のはくまくトランジスタを速く、安定にすることに成功しました。",
+     "show": "レーザー1回でIGZO TFTが高速・安定に"
+    },
+    {
+     "say": "電極の抵抗がおよそ六割減り、電圧をかけ続けても特性がずれにくくなり、次世代メモリーへの道が開けます。",
+     "show": "接触抵抗-59%、変動-83%"
+    }
+   ],
+   "link": {
+    "url": "https://www.nanowerk.com/nanotechnology-news3/newsid=70695.php",
+    "title": "Single laser treatment makes oxide semiconductors faster and more stable",
+    "site": "Nanowerk",
+    "description": "DGISTが単一のレーザー処理でIGZO薄膜トランジスタの性能と安定性を同時に高め、次世代メモリへの応用を示した。"
+   }
+  },
+  {
+   "label": "「電子テスラバルブ」で電子が流体のように",
+   "points": [
+    "ロシア・半導体物理研究所",
+    "逆向きの抵抗が最大40倍",
+    "電子の乱流の手がかりに"
+   ],
+   "details": [
+    "サリポフ氏らは、テスラが1920年に特許を取った、動く部品なしで一方向に流れやすくする弁の形を、ガリウムヒ素系の二次元電子ガスに再現した。",
+    "電流がある値を超えると整流が急に現れ、逆向きの抵抗は順向きの最大40倍になった。",
+    "温度が上がると効果は弱まり、電子の集団的な流れや乱流の研究、高周波整流への応用が期待される。"
+   ],
+   "url": "https://phys.org/news/2026-11-electron-tesla-valve-electrons-fluid.html",
+   "lines": [
+    {
+     "say": "ロシアの研究チームは、百年前にテスラが考えた弁の形を電子の通り道に作り、電子が流体のように一方向へ流れることを確かめました。",
+     "show": "電子テスラバルブ、流体のように整流"
+    },
+    {
+     "say": "逆向きには抵抗が最大で四十倍にもなり、電子の乱流や、高い周波数での整流への応用が期待されます。",
+     "show": "逆向きの抵抗は最大40倍"
+    }
+   ],
+   "link": {
+    "url": "https://phys.org/news/2026-11-electron-tesla-valve-electrons-fluid.html",
+    "title": "'Electron Tesla valve' shows how electrons can flow like a fluid",
+    "site": "Phys.org",
+    "description": "テスラバルブの形を二次元電子ガスに再現し、電子が流体のように一方向に流れやすくなることを示した。"
+   }
+  },
+  {
+   "label": "木材の衛星、宇宙で半年間の耐久試験へ",
+   "points": [
+    "ETHチューリッヒのArboSat",
+    "11/29にISSへ打ち上げ",
+    "圧縮木材はアルミの半分の密度"
+   ],
+   "details": [
+    "ETHチューリッヒのArboSatは、圧縮して強くした木材4試料を11月29日にシグナス補給船でISSへ送り、船外で半年間さらす。",
+    "圧縮木材はアルミの半分の密度で、同じ曲げ強さなら30〜40%軽く、燃え尽きても酸化アルミニウムを残さない。",
+    "2027年夏に回収し、質量や強さ、表面の損傷、ガスの放出を調べる。"
+   ],
+   "url": "https://phys.org/news/2026-11-months-orbit-wood-aluminum-satellites.html",
+   "lines": [
+    {
+     "say": "スイスの研究チームは、ぎゅっと圧縮した木材を国際宇宙ステーションに送り、半年間、宇宙の環境にさらして試します。",
+     "show": "木材の衛星材料、ISSで半年試験"
+    },
+    {
+     "say": "木材はアルミより軽く、燃え尽きても酸化アルミニウムを残しにくいため、衛星を環境にやさしくする材料として期待されています。",
+     "show": "11/29打ち上げ、2027年夏に回収"
+    }
+   ],
+   "link": {
+    "url": "https://phys.org/news/2026-11-months-orbit-wood-aluminum-satellites.html",
+    "title": "Six months in orbit will test whether wood can replace aluminum in satellites",
+    "site": "Phys.org",
+    "description": "ETHチューリッヒが圧縮木材の試料をISS船外で半年さらし、アルミに代わる衛星材料になるか試す。"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、はくまくの磁化を測り、材料設計につなげた鉄白金の研究です。",
+   "show": "注目はFePt薄膜の磁化ダイナミクス"
+  },
+  {
+   "say": "それでは、今日もよい一日を。明日も朝のサイエンスニュースでお会いしましょう。",
+   "show": "今日もよい一日を。また明日。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "date": "2026-12-01",
+ "lang": "ja",
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.498,
+   "show": "おはようございます、ラディです。",
+   "part": 0
+  },
+  {
+   "start": 6.748,
+   "end": 12.831,
+   "show": "12/1(火) 薄膜・半導体・電子・木の衛星",
+   "part": 0
+  },
+  {
+   "start": 13.881,
+   "end": 24.168,
+   "show": "FePt薄膜、Nd添加で減衰+40%",
+   "part": 1
+  },
+  {
+   "start": 24.418,
+   "end": 33.172,
+   "show": "HAMR向けHDD材料の設計に前進",
+   "part": 1
+  },
+  {
+   "start": 34.222,
+   "end": 43.73,
+   "show": "レーザー1回でIGZO TFTが高速・安定に",
+   "part": 2
+  },
+  {
+   "start": 43.98,
+   "end": 52.107,
+   "show": "接触抵抗-59%、変動-83%",
+   "part": 2
+  },
+  {
+   "start": 53.157,
+   "end": 63.676,
+   "show": "電子テスラバルブ、流体のように整流",
+   "part": 3
+  },
+  {
+   "start": 63.926,
+   "end": 71.983,
+   "show": "逆向きの抵抗は最大40倍",
+   "part": 3
+  },
+  {
+   "start": 73.033,
+   "end": 81.985,
+   "show": "木材の衛星材料、ISSで半年試験",
+   "part": 4
+  },
+  {
+   "start": 82.235,
+   "end": 91.221,
+   "show": "11/29打ち上げ、2027年夏に回収",
+   "part": 4
+  },
+  {
+   "start": 92.271,
+   "end": 98.343,
+   "show": "注目はFePt薄膜の磁化ダイナミクス",
+   "part": 5
+  },
+  {
+   "start": 98.593,
+   "end": 103.643,
+   "show": "今日もよい一日を。また明日。",
+   "part": 5
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 12.831
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 13.881,
+   "end": 33.172
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 34.222,
+   "end": 52.107
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 53.157,
+   "end": 71.983
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 73.033,
+   "end": 91.221
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 92.271,
+   "end": 103.643
+  }
+ ],
+ "seconds": 105.14,
+ "made_at": "2026-12-01T05:34:24"
+}
