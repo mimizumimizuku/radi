@@ -1,0 +1,263 @@
+{
+ "title": "細いほど電気が流れる材料と、ISSへの補給",
+ "opening": [
+  {
+   "say": "おはようございます、ラディです。十二月二日、水曜日、朝のサイエンスニュースをお届けします。",
+   "show": "おはようございます、ラディです。12/2(水)"
+  },
+  {
+   "say": "きょうは、はくまくの話題を中心に、四本のニュースをお届けします。",
+   "show": "きょうは薄膜の話題を中心に4本"
+  }
+ ],
+ "news": [
+  {
+   "label": "細くするほど電気が流れる材料",
+   "points": [
+    "スタンフォード大学がニオブリン化物（NbP）のナノリボンを作製",
+    "幅5〜6nm・厚さ1.5nmで、銅より低い抵抗率に",
+    "常温で動作し、既存の製造技術と相性がよい"
+   ],
+   "details": [
+    "銅は細くすると抵抗が上がるのが課題だったが、NbPは表面を電流が流れるため、細いほど抵抗率が下がった。",
+    "研究は11月25日付のNatureに掲載。表面・端の伝導が製造のばらつきにも強いという。",
+    "将来のチップ配線への応用が期待される。"
+   ],
+   "url": "https://techxplore.com/news/2026-11-tiny-nbp-wires-chips-efficient.pdf",
+   "lines": [
+    {
+     "say": "スタンフォード大学の研究で、ニオブリン化物という材料を、幅およそ六ナノメートルのはくまくから切り出した細いリボンにすると、",
+     "show": "NbPを幅約6nmのリボンにすると"
+    },
+    {
+     "say": "銅とは逆に、細くするほど電気が流れやすくなり、常温で銅より低い抵抗を示しました。",
+     "show": "細いほど抵抗が下がり、常温で銅を上回る"
+    }
+   ],
+   "link": {
+    "url": "https://techxplore.com/news/2026-11-tiny-nbp-wires-chips-efficient.pdf",
+    "title": "Tiny NbP wires could make computer chips more efficient where copper falters",
+    "site": "Tech Xplore",
+    "description": "スタンフォード大学のチームが、NbPのナノリボンは細くするほど抵抗率が下がり、常温で銅より効率よく電気を流すとNatureで報告。"
+   }
+  },
+  {
+   "label": "超伝導の薄膜、ホール・電子の両ドープで実現",
+   "points": [
+    "Natureに12月1日掲載、南方科技大学などの研究",
+    "無限層銅酸化物の単結晶薄膜で超伝導を実現",
+    "超伝導転移は40K超、ゼロ抵抗は24Kで達成"
+   ],
+   "details": [
+    "ホール・ドープ側は長らく均一なドープが難しかったが、(Ca,Li)CuO2の薄膜で実現した。",
+    "膜の面内の電気抵抗に大きな異方性があり、銅酸素面の二次元性が示された。",
+    "高温超伝導の仕組みを探る新たな土台になるという。"
+   ],
+   "url": "https://www.nature.com/articles/s41586-026-11486-4",
+   "lines": [
+    {
+     "say": "南方科技大学などのチームは、無限層と呼ばれる銅酸化物のはくまくで、ホールと電子、両方のドープによる超伝導を実現しました。",
+     "show": "無限層銅酸化物の薄膜で両ドープ超伝導"
+    },
+    {
+     "say": "超伝導への転移は四十ケルビン以上で始まり、二十四ケルビンで抵抗がゼロになりました。",
+     "show": "転移は40K超、ゼロ抵抗は24Kで達成"
+    }
+   ],
+   "link": {
+    "url": "https://www.nature.com/articles/s41586-026-11486-4",
+    "title": "Hole- and electron-doped infinite-layer cuprate superconductors",
+    "site": "Nature",
+    "description": "無限層銅酸化物の単結晶薄膜でホール・電子両ドープの超伝導を実現し、高温超伝導の機構解明の土台になると報告。"
+   }
+  },
+  {
+   "label": "見えない赤外線をとらえる有機半導体",
+   "points": [
+    "DGISTの研究、ACS Nanoに掲載",
+    "分子の橋の部分を硫黄からセレンに置換",
+    "バンドギャップが1.07eVから0.98eVに縮小"
+   ],
+   "details": [
+    "吸収範囲の上限は1149nmから1263nmに広がり、電荷を妨げるトラップ密度は約8分の1に減った。",
+    "試作した光検出器は波長1200nmで外部量子効率12.5%、従来の約8.6倍だった。",
+    "夜間観測や生体イメージング、光通信への応用が期待される。"
+   ],
+   "url": "https://phys.org/news/2026-11-molecular-bridges-invisible-sharper-focus.html",
+   "lines": [
+    {
+     "say": "韓国のディージストのチームは、分子の橋の部分を変えた有機半導体で、目に見えない短波赤外線をとらえる検出器を作りました。",
+     "show": "DGIST、有機半導体で短波赤外線を検出"
+    },
+    {
+     "say": "バンドギャップは一点ゼロ七エレクトロンボルトからゼロ点九八エレクトロンボルトに縮み、吸収できる光の範囲が広がりました。",
+     "show": "バンドギャップ1.07eV→0.98eV、吸収範囲が拡大"
+    }
+   ],
+   "link": {
+    "url": "https://phys.org/news/2026-11-molecular-bridges-invisible-sharper-focus.html",
+    "title": "Changing molecular bridges brings 'invisible light' into sharper focus",
+    "site": "Phys.org",
+    "description": "DGISTのチームが分子のπ橋を改変した有機半導体で、短波赤外線の検出範囲を広げつつノイズを下げたと報告。"
+   }
+  },
+  {
+   "label": "補給船シグナスXL、宇宙ステーションに到着",
+   "points": [
+    "NASAが12月1日に発表",
+    "11月29日打ち上げ、約11,000ポンドの物資を搭載",
+    "2027年5月まで滞在し、その後大気圏で燃焼"
+   ],
+   "details": [
+    "カナダアーム2でキャプチャされ、ユニティの地球側ポートに設置された。",
+    "船名は故ジム・ラヴェル宇宙飛行士にちなむ『S.S. James \"Jim\" A. Lovell』。",
+    "食料や実験装置など、長期滞在に必要な物資を運んだ。"
+   ],
+   "url": "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-installed-on-station-for-cargo-operations/",
+   "lines": [
+    {
+     "say": "ノースロップ・グラマン社の補給船シグナスエックスエルが、国際宇宙ステーションに到着し、ユニティのポートに設置されました。",
+     "show": "補給船シグナスXLがISSに到着"
+    },
+    {
+     "say": "十一月二十九日に打ち上げられ、およそ一万一千ポンドの物資と実験装置を運びました。",
+     "show": "11/29打ち上げ、約11,000ポンドの物資を搭載"
+    }
+   ],
+   "link": {
+    "url": "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-installed-on-station-for-cargo-operations/",
+    "title": "Cygnus XL Installed on Station for Cargo Operations",
+    "site": "NASA",
+    "description": "シグナスXLがカナダアーム2でキャプチャされ、ユニティに設置された。約11,000ポンドの物資をISSへ運んだ。"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "細くするほど電気が流れやすくなるなんて、常識をくつがえす材料ですね。",
+   "show": "細いほど流れる材料、常識をくつがえす発見"
+  },
+  {
+   "say": "それでは、きょうもよい一日を。ラディでした。",
+   "show": "きょうもよい一日を。ラディでした。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "date": "2026-12-02",
+ "lang": "ja",
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 7.473,
+   "show": "おはようございます、ラディです。12/2(水)",
+   "part": 0
+  },
+  {
+   "start": 7.723,
+   "end": 12.495,
+   "show": "きょうは薄膜の話題を中心に4本",
+   "part": 0
+  },
+  {
+   "start": 13.545,
+   "end": 22.357,
+   "show": "NbPを幅約6nmのリボンにすると",
+   "part": 1
+  },
+  {
+   "start": 22.607,
+   "end": 29.143,
+   "show": "細いほど抵抗が下がり、常温で銅を上回る",
+   "part": 1
+  },
+  {
+   "start": 30.193,
+   "end": 40.015,
+   "show": "無限層銅酸化物の薄膜で両ドープ超伝導",
+   "part": 2
+  },
+  {
+   "start": 40.265,
+   "end": 46.5,
+   "show": "転移は40K超、ゼロ抵抗は24Kで達成",
+   "part": 2
+  },
+  {
+   "start": 47.55,
+   "end": 56.977,
+   "show": "DGIST、有機半導体で短波赤外線を検出",
+   "part": 3
+  },
+  {
+   "start": 57.227,
+   "end": 66.132,
+   "show": "バンドギャップ1.07eV→0.98eV、吸収範囲が拡大",
+   "part": 3
+  },
+  {
+   "start": 67.182,
+   "end": 76.098,
+   "show": "補給船シグナスXLがISSに到着",
+   "part": 4
+  },
+  {
+   "start": 76.348,
+   "end": 82.966,
+   "show": "11/29打ち上げ、約11,000ポンドの物資を搭載",
+   "part": 4
+  },
+  {
+   "start": 84.016,
+   "end": 89.206,
+   "show": "細いほど流れる材料、常識をくつがえす発見",
+   "part": 5
+  },
+  {
+   "start": 89.456,
+   "end": 92.381,
+   "show": "きょうもよい一日を。ラディでした。",
+   "part": 5
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 12.495
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 13.545,
+   "end": 29.143
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 30.193,
+   "end": 46.5
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 47.55,
+   "end": 66.132
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 67.182,
+   "end": 82.966
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 84.016,
+   "end": 92.381
+  }
+ ],
+ "seconds": 93.88,
+ "made_at": "2026-12-02T05:33:10"
+}
