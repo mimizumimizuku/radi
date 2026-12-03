@@ -1,0 +1,263 @@
+{
+ "title": "空気に強い薄膜と細いほど通る配線",
+ "opening": [
+  {
+   "say": "おはようございます、ラディです。十二月四日、金曜日の朝です。",
+   "show": "おはようございます、ラディです。"
+  },
+  {
+   "say": "材料や半導体、宇宙の話題を四本、九十秒ほどでお届けします。",
+   "show": "2026年12月4日（金）朝のサイエンスニュース"
+  }
+ ],
+ "news": [
+  {
+   "label": "フッ素で空気に強くなった有機半導体",
+   "points": [
+    "水素をすべてフッ素に置き換えた新材料F8TANC",
+    "薄膜にしやすく、空気中でも安定なラジカル",
+    "薄膜トランジスタで電子の流れを確認"
+   ],
+   "details": [
+    "東京理科大学のチームが、有機n型半導体TANCの水素8個をすべてフッ素に置き換え、F8TANCを合成しました。",
+    "LUMOは約−4.92 eVと、有機n型半導体の中でも最も低い水準で、面対面の積層構造が電子伝導を助けます。",
+    "真空下で薄膜化したFETでは電子移動度2.14×10⁻³ cm²/Vsの電子輸送を確認。柔軟な電子デバイスへの応用が期待されます。"
+   ],
+   "url": "https://phys.org/news/2026-12-fluorinated-semiconductor-tackles-air-instability.html",
+   "lines": [
+    {
+     "say": "東京理科大学のチームが、水素をフッ素に置きかえた新しい有機半導体を作りました。はくまくにしやすく、空気に強いのが特徴です。",
+     "show": "フッ素化で空気に強い有機半導体F8TANC"
+    },
+    {
+     "say": "電子を受け取る力は、マイナス四点九二エレクトロンボルトと、とても低い値です。はくまくのトランジスタでも、電子の流れが確認されました。",
+     "show": "LUMO −4.92 eV／薄膜FETで電子輸送を確認"
+    }
+   ],
+   "link": {
+    "url": "https://phys.org/news/2026-12-fluorinated-semiconductor-tackles-air-instability.html",
+    "title": "Fluorinated semiconductor tackles air instability in organic electronics",
+    "site": "Phys.org",
+    "description": "東京理科大学のチームが全フッ素化した有機n型半導体F8TANCを合成。薄膜化しやすく空気中で安定で、薄膜FETで電子輸送を確認した。"
+   }
+  },
+  {
+   "label": "細くなるほど電気が通りやすくなる配線",
+   "points": [
+    "トポロジカル半金属・リン化ニオブのナノリボン",
+    "厚さ5nmと1.5nmでは細いほど抵抗が低下",
+    "銅に代わる将来のチップ配線候補に"
+   ],
+   "details": [
+    "スタンフォード大学のチームが、産業と相性のよいトップダウン手法でリン化ニオブのナノリボンを作製し、Natureに報告しました。",
+    "厚さ10nmでは細いほど抵抗が上がりましたが、厚さ5nmと1.5nmでは逆に抵抗が下がりました。",
+    "6K以下では超伝導も示し、量子コンピューターの配線への応用も考えられます。ただし解釈には検証が必要との指摘もあります。"
+   ],
+   "url": "https://physicsworld.com/a/semimetal-nanoribbons-become-better-electrical-conductors-as-they-get-thinner/",
+   "lines": [
+    {
+     "say": "スタンフォード大学のチームが、リン化ニオブという半金属を、細いリボン状に加工しました。",
+     "show": "リン化ニオブのナノリボン、細いほど低抵抗"
+    },
+    {
+     "say": "細くするほど電気が通りやすくなり、銅に代わる将来のチップ配線として期待されています。",
+     "show": "厚さ5nm・1.5nmで抵抗が低下／銅の代替候補"
+    }
+   ],
+   "link": {
+    "url": "https://physicsworld.com/a/semimetal-nanoribbons-become-better-electrical-conductors-as-they-get-thinner/",
+    "title": "Semimetal nanoribbons become better electrical conductors as they get thinner",
+    "site": "Physics World",
+    "description": "スタンフォード大学のチームがリン化ニオブのナノリボンを作製。厚さ5nmと1.5nmでは細いほど抵抗が下がり、銅に代わる配線候補としてNatureに報告された。"
+   }
+  },
+  {
+   "label": "ホールと電子、両ドープの銅酸化物超伝導体",
+   "points": [
+    "無限層銅酸化物の単結晶薄膜で超伝導を実現",
+    "ホール・電子の両方向のドープに成功",
+    "転移は40K超、ゼロ抵抗は24Kで達成"
+   ],
+   "details": [
+    "南方科技大学などのチームが、ホール・ドープした(Ca,Li)CuO2+δと電子ドープした(Sr,Eu)CuO2の単結晶薄膜で超伝導を実現し、Natureに報告しました。",
+    "これまで難しかった均一なホール・ドープが可能になり、銅酸化物面の本質的な物理を探る土台になります。",
+    "ホール・ドープ側では超伝導転移が40K超で始まり、24Kでゼロ抵抗に達しました。"
+   ],
+   "url": "https://www.nature.com/articles/s41586-026-11486-4",
+   "lines": [
+    {
+     "say": "銅酸化物のはくまくで、電子をぬく方向と足す方向、両方の超伝導が実現しました。",
+     "show": "無限層銅酸化物薄膜で両ドープの超伝導"
+    },
+    {
+     "say": "超伝導は四十ケルビンをこえて始まり、二十四ケルビンで抵抗がゼロに。高温超伝導のしくみを探る土台になります。",
+     "show": "転移40K超、ゼロ抵抗24K／Nature 12/1"
+    }
+   ],
+   "link": {
+    "url": "https://www.nature.com/articles/s41586-026-11486-4",
+    "title": "Hole- and electron-doped infinite-layer cuprate superconductors",
+    "site": "Nature",
+    "description": "南方科技大学などのチームが無限層銅酸化物の単結晶薄膜でホール・電子両ドープの超伝導を実現。転移は40K超、ゼロ抵抗は24K。"
+   }
+  },
+  {
+   "label": "エウロパ・クリッパー、地球で加速し木星へ",
+   "points": [
+    "12月3日に地球から約3,140〜3,450kmで最接近",
+    "地球の重力で加速するフライバイ（重力アシスト）",
+    "9台の観測装置をすべて動かし較正も実施"
+   ],
+   "details": [
+    "NASA最大の深宇宙探査機エウロパ・クリッパーが、12月3日に地球をフライバイし、重力アシストで木星へ向けて加速しました。",
+    "最接近はアフリカ西方の上空、米東部時間15時14分で、地球から約3,140〜3,450kmの距離でした。",
+    "9台の科学装置をすべて稼働させて地球を観測し、木星到着（2030年4月予定）に向けた較正を行いました。"
+   ],
+   "url": "https://science.nasa.gov/blogs/europa-clipper/2026/11/25/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/",
+   "lines": [
+    {
+     "say": "木星の月エウロパをめざす探査機が、きのう地球のそばを通り、重力で加速しました。",
+     "show": "エウロパ・クリッパー、12/3に地球フライバイ"
+    },
+    {
+     "say": "九つの装置をすべて動かして地球を観測し、二〇三〇年四月の木星到着にそなえます。",
+     "show": "重力アシストで加速／2030年4月に木星到着へ"
+    }
+   ],
+   "link": {
+    "url": "https://science.nasa.gov/blogs/europa-clipper/2026/11/25/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/",
+    "title": "NASA’s Europa Clipper Zooming by Earth on Way to Jupiter’s Icy Moon",
+    "site": "NASA",
+    "description": "エウロパ・クリッパーが12月3日に地球をフライバイ。重力アシストで加速し、2030年4月の木星到着へ。9台の装置を稼働させ較正も行った。"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "きょう注目の一本は、空気に強い有機半導体のはくまくです。はくまくの電気測定が、また一歩すすみそうです。",
+   "show": "注目は空気に強い有機半導体のはくまく"
+  },
+  {
+   "say": "それでは、よい一日を。ラディでした。",
+   "show": "よい一日を。ラディでした。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "date": "2026-12-04",
+ "lang": "ja",
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 5.592,
+   "show": "おはようございます、ラディです。",
+   "part": 0
+  },
+  {
+   "start": 5.842,
+   "end": 11.067,
+   "show": "2026年12月4日（金）朝のサイエンスニュース",
+   "part": 0
+  },
+  {
+   "start": 12.117,
+   "end": 21.8,
+   "show": "フッ素化で空気に強い有機半導体F8TANC",
+   "part": 1
+  },
+  {
+   "start": 22.05,
+   "end": 32.8,
+   "show": "LUMO −4.92 eV／薄膜FETで電子輸送を確認",
+   "part": 1
+  },
+  {
+   "start": 33.85,
+   "end": 40.038,
+   "show": "リン化ニオブのナノリボン、細いほど低抵抗",
+   "part": 2
+  },
+  {
+   "start": 40.288,
+   "end": 46.488,
+   "show": "厚さ5nm・1.5nmで抵抗が低下／銅の代替候補",
+   "part": 2
+  },
+  {
+   "start": 47.538,
+   "end": 54.284,
+   "show": "無限層銅酸化物薄膜で両ドープの超伝導",
+   "part": 3
+  },
+  {
+   "start": 54.534,
+   "end": 63.183,
+   "show": "転移40K超、ゼロ抵抗24K／Nature 12/1",
+   "part": 3
+  },
+  {
+   "start": 64.233,
+   "end": 70.491,
+   "show": "エウロパ・クリッパー、12/3に地球フライバイ",
+   "part": 4
+  },
+  {
+   "start": 70.741,
+   "end": 77.73,
+   "show": "重力アシストで加速／2030年4月に木星到着へ",
+   "part": 4
+  },
+  {
+   "start": 78.78,
+   "end": 87.313,
+   "show": "注目は空気に強い有機半導体のはくまく",
+   "part": 5
+  },
+  {
+   "start": 87.563,
+   "end": 90.222,
+   "show": "よい一日を。ラディでした。",
+   "part": 5
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 11.067
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 12.117,
+   "end": 32.8
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 33.85,
+   "end": 46.488
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 47.538,
+   "end": 63.183
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 64.233,
+   "end": 77.73
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 78.78,
+   "end": 90.222
+  }
+ ],
+ "seconds": 91.72,
+ "made_at": "2026-12-03T20:32:00"
+}
