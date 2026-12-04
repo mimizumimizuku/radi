@@ -1,0 +1,263 @@
+{
+ "title": "空気に強い有機半導体と熱い電子の長旅",
+ "opening": [
+  {
+   "say": "おはようございます、ラディです。",
+   "show": "おはようございます、ラディです。"
+  },
+  {
+   "say": "今日は十二月五日、土曜日。朝のサイエンスニュースをお届けします。",
+   "show": "12月5日（土）朝のサイエンスニュース"
+  }
+ ],
+ "news": [
+  {
+   "label": "フッ素で空気に強くなった有機半導体",
+   "points": [
+    "水素をすべてフッ素に置き換えた新材料F8TANC",
+    "LUMOは約−4.92 eVと極めて低い水準",
+    "薄膜トランジスタで電子輸送を確認"
+   ],
+   "details": [
+    "東京理科大学の研究チームが、有機n型半導体TANCの水素8個をすべてフッ素に置き換え、F8TANCを合成した。",
+    "分子が向かい合って積み重なる構造になり、電子が流れやすくなった。",
+    "真空蒸着で作った薄膜トランジスタで電子輸送を確認し、論文はMaterials Advancesに掲載された。"
+   ],
+   "url": "https://phys.org/news/2026-12-fluorinated-semiconductor-tackles-air-instability.html",
+   "lines": [
+    {
+     "say": "東京理科大学のチームが、有機半導体の水素をすべてフッ素に置き換え、空気に強く、はくまくにしやすい新材料を作りました。",
+     "show": "フッ素置換で空気に強い有機半導体F8TANC"
+    },
+    {
+     "say": "電子を受け取りやすさを示す値は、マイナス四点九二エレクトロンボルト。はくまくのトランジスタでも電子の流れを確認しました。",
+     "show": "LUMO −4.92eV／薄膜トランジスタで電子輸送"
+    }
+   ],
+   "link": {
+    "url": "https://phys.org/news/2026-12-fluorinated-semiconductor-tackles-air-instability.html",
+    "title": "Fluorinated semiconductor tackles air instability in organic electronics",
+    "site": "Phys.org",
+    "description": "東京理科大学のチームが有機半導体TANCの水素をすべてフッ素に置き換え、空気に強く薄膜化しやすい新材料F8TANCを合成。薄膜トランジスタで電子輸送を確認した。"
+   }
+  },
+  {
+   "label": "熱い電子が0.15ミリを旅する量子ドット",
+   "points": [
+    "マンガンを入れた量子ドット固体で実現",
+    "室温の電子移動度は約150 cm²/Vs",
+    "輸送距離は約0.15 mmに到達"
+   ],
+   "details": [
+    "ロスアラモス国立研究所の研究で、磁性マンガンイオンによるスピン交換が、冷えかけた電子を繰り返し高エネルギー状態へ押し戻した。",
+    "通常、熱い電子は数ピコ秒でエネルギーを失うが、この仕組みで数ナノ秒にわたり高い移動度を保った。",
+    "高速な放射線検出器などへの応用が期待され、論文はNatureに掲載された。"
+   ],
+   "url": "https://phys.org/news/2026-12-magnetic-dopants-hot-electrons-distance.html",
+   "lines": [
+    {
+     "say": "ロスアラモス国立研究所のチームが、磁性マンガンを入れた量子ドットの固体で、熱い電子を遠くまで運ぶことに成功しました。",
+     "show": "磁性ドープ量子ドットでホット電子を長距離輸送"
+    },
+    {
+     "say": "室温での電子の移動度はおよそ百五十、輸送距離はおよそ〇点一五ミリ。高速な放射線検出器への応用が期待されます。",
+     "show": "移動度 約150cm²/Vs／輸送距離 約0.15mm"
+    }
+   ],
+   "link": {
+    "url": "https://phys.org/news/2026-12-magnetic-dopants-hot-electrons-distance.html",
+    "title": "Magnetic dopants help hot electrons go the distance in quantum dot solids",
+    "site": "Phys.org",
+    "description": "ロスアラモス国立研究所が、マンガンをドープした量子ドット固体でホット電子の長距離輸送を実現。室温の移動度は約150cm²/Vs、輸送距離は約0.15mmに達した。"
+   }
+  },
+  {
+   "label": "半導体の励起子で作る超固体結晶",
+   "points": [
+    "電子と正孔の対「励起子」を格子に閉じ込めた",
+    "数百個の粒子からなる超固体結晶を実現",
+    "欠陥がなくても超流動性を示すことを確認"
+   ],
+   "details": [
+    "コートダジュール大学とCNRSなどの研究チームが、ガリウムヒ素の二層構造に電場で作った格子に励起子を閉じ込めた。",
+    "空間干渉計で調べると、結晶全体で量子的な協調が保たれ、小さな量子渦も見つかった。",
+    "これまで超固体はヘリウムの欠陥が必要と考えられてきたが、欠陥なしでも成り立つことが示された。論文はNature Physicsに掲載。"
+   ],
+   "url": "https://phys.org/news/2026-12-physicists-supersolid-crystals-strongly-interacting.html",
+   "lines": [
+    {
+     "say": "フランスの研究チームが、半導体の中の電子と正孔の対を使い、固体でありながら摩擦なしに流れる超固体結晶を作りました。",
+     "show": "励起子で超固体結晶を実現"
+    },
+    {
+     "say": "数百個の粒子からなる結晶で、欠陥がなくても超流動性が現れることを確かめました。量子物質の研究が進みそうです。",
+     "show": "欠陥なしで超流動性／Nature Physicsに掲載"
+    }
+   ],
+   "link": {
+    "url": "https://phys.org/news/2026-12-physicists-supersolid-crystals-strongly-interacting.html",
+    "title": "Physicists create supersolid crystals from strongly interacting excitons",
+    "site": "Phys.org",
+    "description": "コートダジュール大学とCNRSなどのチームが、半導体励起子で数百個の粒子からなる超固体結晶を実現。欠陥なしでも超流動性を示すことを確認した。"
+   }
+  },
+  {
+   "label": "エウロパ・クリッパー、地球フライバイ完了",
+   "points": [
+    "地球から約3,200 kmの距離を通過",
+    "地球の重力で加速し、木星へ向かう",
+    "2030年4月に木星到着の予定"
+   ],
+   "details": [
+    "NASAのエウロパ・クリッパーは12月3日、地球の重力を使ったフライバイを完了し、9基の科学観測装置をすべて起動して観測のリハーサルを行った。",
+    "目的地は木星の氷の月エウロパで、氷の下には地球の2倍ともいわれる海があると考えられている。",
+    "片道およそ29億キロメートルの旅で、2030年4月の木星到着を目指す。"
+   ],
+   "url": "https://phys.org/news/2026-12-nasa-europa-clipper-earth-jupiter.html",
+   "lines": [
+    {
+     "say": "NASAの探査機エウロパ・クリッパーが、地球のそばをかすめて重力の助けを借り、木星の氷の月エウロパへ向かいました。",
+     "show": "エウロパ・クリッパー地球フライバイ完了"
+    },
+    {
+     "say": "最接近は地球からおよそ三千二百キロ。九つの観測装置をすべて起動し、エウロパでの本番に向けた予行演習も行いました。",
+     "show": "最接近 約3,200km／2030年4月 木星到着予定"
+    }
+   ],
+   "link": {
+    "url": "https://phys.org/news/2026-12-nasa-europa-clipper-earth-jupiter.html",
+    "title": "NASA's Europa Clipper buzzes Earth on its way to Jupiter and its icy moon",
+    "site": "Phys.org",
+    "description": "NASAのエウロパ・クリッパーが地球フライバイを完了し、地球の重力で加速して木星へ。2030年4月の到着を目指す。"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は、熱い電子の長旅です。冷めかけた電子を何度も温め直す発想が、検出器の未来を広げそうです。",
+   "show": "注目：ホット電子の長距離輸送"
+  },
+  {
+   "say": "それでは、今日もよい一日を。ラディでした。",
+   "show": "今日もよい一日を。ラディでした。"
+  }
+ ],
+ "highlight": 1,
+ "format": "monoradio/news-1",
+ "date": "2026-12-05",
+ "lang": "ja",
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 2.388,
+   "show": "おはようございます、ラディです。",
+   "part": 0
+  },
+  {
+   "start": 2.638,
+   "end": 7.503,
+   "show": "12月5日（土）朝のサイエンスニュース",
+   "part": 0
+  },
+  {
+   "start": 8.553,
+   "end": 18.131,
+   "show": "フッ素置換で空気に強い有機半導体F8TANC",
+   "part": 1
+  },
+  {
+   "start": 18.381,
+   "end": 27.587,
+   "show": "LUMO −4.92eV／薄膜トランジスタで電子輸送",
+   "part": 1
+  },
+  {
+   "start": 28.637,
+   "end": 37.577,
+   "show": "磁性ドープ量子ドットでホット電子を長距離輸送",
+   "part": 2
+  },
+  {
+   "start": 37.827,
+   "end": 47.045,
+   "show": "移動度 約150cm²/Vs／輸送距離 約0.15mm",
+   "part": 2
+  },
+  {
+   "start": 48.095,
+   "end": 57.558,
+   "show": "励起子で超固体結晶を実現",
+   "part": 3
+  },
+  {
+   "start": 57.808,
+   "end": 66.887,
+   "show": "欠陥なしで超流動性／Nature Physicsに掲載",
+   "part": 3
+  },
+  {
+   "start": 67.937,
+   "end": 76.656,
+   "show": "エウロパ・クリッパー地球フライバイ完了",
+   "part": 4
+  },
+  {
+   "start": 76.906,
+   "end": 86.403,
+   "show": "最接近 約3,200km／2030年4月 木星到着予定",
+   "part": 4
+  },
+  {
+   "start": 87.453,
+   "end": 96.09,
+   "show": "注目：ホット電子の長距離輸送",
+   "part": 5
+  },
+  {
+   "start": 96.34,
+   "end": 99.266,
+   "show": "今日もよい一日を。ラディでした。",
+   "part": 5
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 7.503
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 8.553,
+   "end": 27.587
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 28.637,
+   "end": 47.045
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 48.095,
+   "end": 66.887
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 67.937,
+   "end": 86.403
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 87.453,
+   "end": 99.266
+  }
+ ],
+ "seconds": 100.77,
+ "made_at": "2026-12-05T05:32:35"
+}
