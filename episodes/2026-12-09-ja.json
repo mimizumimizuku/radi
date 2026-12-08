@@ -1,0 +1,263 @@
+{
+ "title": "酸化ガリウムの移動度更新と、ローマンの初画像",
+ "opening": [
+  {
+   "say": "おはようございます、ラディです。令和八年十二月九日、水曜日の朝のサイエンスニュースをお届けします。",
+   "show": "おはようございます、ラディです。2026年12月9日（水）"
+  },
+  {
+   "say": "今日は半導体材料の進展を中心に、太陽電池や宇宙望遠鏡の話題まで、四本を駆け足で紹介します。",
+   "show": "半導体から宇宙まで、今日の4本"
+  }
+ ],
+ "news": [
+  {
+   "label": "α-Ga₂O₃で電子移動度が過去最高に",
+   "points": [
+    "NIMSとNGKが新テンプレートで結晶成長",
+    "格子不整合 0.45%→0.14%に低減",
+    "移動度203 cm²/V·s、理論値220に接近"
+   ],
+   "details": [
+    "α-Ga2O3は超ワイドバンドギャップで高耐圧パワー半導体候補だが、サファイアとの格子不整合による欠陥が課題だった。",
+    "鉄を含む酸化クロム系テンプレートで厚さ21μmまで欠陥密度を抑えて成長できた。",
+    "室温・電子濃度2.2×10^16 cm-3で移動度203を記録し、同濃度従来比3倍超となった。"
+   ],
+   "url": "https://techxplore.com/news/2026-12-method-alpha-gallium-oxide-electron.html",
+   "lines": [
+    {
+     "say": "物質・材料研究機構と日本ガイシが、パワー半導体候補のアルファ型酸化ガリウムで、電子の動きやすさを示す移動度を大幅に高めました。",
+     "show": "NIMS・NGK、α-Ga₂O₃の電子移動度が過去最高に"
+    },
+    {
+     "say": "下地との原子間隔のずれを減らす新しい土台を使い、移動度は理論予測に迫る値まで伸びて、電力損失の低減が期待されます。",
+     "show": "移動度203 cm²/V·s、理論値220に接近"
+    }
+   ],
+   "link": {
+    "url": "https://techxplore.com/news/2026-12-method-alpha-gallium-oxide-electron.html",
+    "title": "New method for growing alpha-gallium oxide improves electron mobility in a promising semiconductor material",
+    "site": "Tech Xplore",
+    "description": "NIMSとNGKが新しい成長テンプレートでα-Ga2O3の格子不整合を減らし、電子移動度203 cm²/V·sを達成した。理論値220に迫る値で、高耐圧パワー半導体の損失低減が期待される。"
+   }
+  },
+  {
+   "label": "CIGS薄膜太陽電池で電子の同期を観測",
+   "points": [
+    "ルンド大がアト秒分光で光吸収直後を撮影",
+    "19フェムト秒周期の電子振動を検出",
+    "異なる結晶構造が連携して働く兆候"
+   ],
+   "details": [
+    "CIGSは薄膜太陽電池に使われる材料で、光を吸収した直後の電子の動きは未解明だった。",
+    "アト秒分光で10億分の10億分の1秒の時間スケールを追い、電子コヒーレンスの兆候を見つけた。",
+    "主構造と欠陥を含む構造の間で電子が協調して動くことが、高効率化の理解につながる可能性がある。"
+   ],
+   "url": "https://phys.org/news/2026-12-ultrafast-pulses-reveal-electrons-sync.html",
+   "lines": [
+    {
+     "say": "ルンド大学のチームが、はくまく太陽電池に使われるシーアイジーエス材料で、光を吸収した直後の電子の動きを捉えました。",
+     "show": "CIGS薄膜太陽電池、光吸収直後の電子を観測"
+    },
+    {
+     "say": "極めて短い光パルスを使う測定で、電子が十九フェムト秒ごとに振動し、材料の異なる部分が連携する様子が見えてきました。",
+     "show": "19フェムト秒周期の電子振動＝電子コヒーレンスの兆候"
+    }
+   ],
+   "link": {
+    "url": "https://phys.org/news/2026-12-ultrafast-pulses-reveal-electrons-sync.html",
+    "title": "Ultrafast light pulses reveal signs of electrons moving in sync in solar cell material",
+    "site": "Phys.org",
+    "description": "ルンド大学がアト秒分光でCIGS薄膜太陽電池材料の光吸収直後を観測し、19フェムト秒周期の電子振動から電子コヒーレンスの兆候を見つけた。材料内の異なる構造が連携して働く可能性を示す。"
+   }
+  },
+  {
+   "label": "シリコンウエハを立体に変えるポップアップ技術",
+   "points": [
+    "ヒューストン大が平らなウエハから3D構造を形成",
+    "0.2mmの微小部品が回転して形を固定",
+    "曲面反射鏡で光学応用を実証"
+   ],
+   "details": [
+    "従来の半導体製造は平らなウエハが前提で、立体形状の設計が難しかった。",
+    "ポリマー膜内の0.2mm四方の部品が二つの安定位置の間を回転し、剥離後に立体形を保持する。",
+    "曲面反射鏡のほか、アンテナや眼・皮膚に沿う医療センサーへの応用が想定される。"
+   ],
+   "url": "https://techxplore.com/news/2026-12-technique-flat-silicon-wafers-complex.html",
+   "lines": [
+    {
+     "say": "ヒューストン大学が、平らなシリコンウエハを絵本のように立体へ変える、新しい半導体製造の手法を発表しました。",
+     "show": "シリコンウエハを3D化するポップアップ技術"
+    },
+    {
+     "say": "微小な部品が回転して形を固定する仕組みで、光を集める曲面の鏡を作り、医療センサーなどへの応用も見込まれます。",
+     "show": "曲面反射鏡を実証、医療・光学への応用に期待"
+    }
+   ],
+   "link": {
+    "url": "https://techxplore.com/news/2026-12-technique-flat-silicon-wafers-complex.html",
+    "title": "'Pop-up' technique transforms flat silicon wafers into complex 3D structures for optics and medicine",
+    "site": "Tech Xplore",
+    "description": "ヒューストン大学が平らなシリコンウエハから立体構造を作るポップアップ技術を開発した。曲面反射鏡を実証し、光学・医療デバイスへの応用が期待される。"
+   }
+  },
+  {
+   "label": "ローマン宇宙望遠鏡が初の宇宙画像を公開",
+   "points": [
+    "NASAが12月7日に高精細画像6点と動画を公開",
+    "天の川の最大画像は100億ピクセル",
+    "燃料は22年分、長期観測が可能に"
+   ],
+   "details": [
+    "ローマンは2026年8月に打ち上げられ、地球から約160万kmのL2点へ向かいながら観測を始めた。",
+    "広視野装置はハッブルの100倍超の視野を持ち、暗黒物質・暗黒エネルギーや系外惑星を探る。",
+    "カリーナ星雲やオリオン星雲などを含む初画像で、科学運用への移行が近づいている。"
+   ],
+   "url": "https://www.smithsonianmag.com/smart-news/see-the-first-dazzling-images-snapped-by-nasas-nancy-grace-roman-space-telescope-which-is-still-en-route-to-its-final-destination-180989997/",
+   "lines": [
+    {
+     "say": "アメリカ航空宇宙局が、ナンシー・グレース・ローマン宇宙望遠鏡で撮影した、初めての宇宙画像を公開しました。",
+     "show": "NASA、ローマン宇宙望遠鏡の初画像を公開"
+    },
+    {
+     "say": "天の川を写した最大の画像は百億ピクセルにのぼり、暗黒物質や系外惑星を探る本格観測への期待が高まります。",
+     "show": "最大100億ピクセル、暗黒物質・系外惑星探査へ"
+    }
+   ],
+   "link": {
+    "url": "https://www.smithsonianmag.com/smart-news/see-the-first-dazzling-images-snapped-by-nasas-nancy-grace-roman-space-telescope-which-is-still-en-route-to-its-final-destination-180989997/",
+    "title": "See the First Dazzling Images Snapped by NASA's Nancy Grace Roman Space Telescope, Which Is Still En Route to Its Final Destination",
+    "site": "Smithsonian Magazine",
+    "description": "NASAが12月7日にローマン宇宙望遠鏡の初画像6点と動画1点を公開した。最大100億ピクセルの天の川画像を含み、燃料は22年分で長期の宇宙探査が可能になる。"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "酸化ガリウムの移動度が理論値に迫ったのは、はくまくの結晶品質を測って磨く研究の力を感じるニュースでした。",
+   "show": "注目はα-Ga₂O₃、理論値に迫る移動度"
+  },
+  {
+   "say": "それでは、今日も良い一日を。ラディでした。また明日、朝のニュースでお会いしましょう。",
+   "show": "今日も良い一日を。ラディでした"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "date": "2026-12-09",
+ "lang": "ja",
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 8.263,
+   "show": "おはようございます、ラディです。2026年12月9日（水）",
+   "part": 0
+  },
+  {
+   "start": 8.513,
+   "end": 16.663,
+   "show": "半導体から宇宙まで、今日の4本",
+   "part": 0
+  },
+  {
+   "start": 17.713,
+   "end": 28.127,
+   "show": "NIMS・NGK、α-Ga₂O₃の電子移動度が過去最高に",
+   "part": 1
+  },
+  {
+   "start": 28.377,
+   "end": 37.804,
+   "show": "移動度203 cm²/V·s、理論値220に接近",
+   "part": 1
+  },
+  {
+   "start": 38.854,
+   "end": 47.991,
+   "show": "CIGS薄膜太陽電池、光吸収直後の電子を観測",
+   "part": 2
+  },
+  {
+   "start": 48.241,
+   "end": 57.924,
+   "show": "19フェムト秒周期の電子振動＝電子コヒーレンスの兆候",
+   "part": 2
+  },
+  {
+   "start": 58.974,
+   "end": 66.95,
+   "show": "シリコンウエハを3D化するポップアップ技術",
+   "part": 3
+  },
+  {
+   "start": 67.2,
+   "end": 76.07,
+   "show": "曲面反射鏡を実証、医療・光学への応用に期待",
+   "part": 3
+  },
+  {
+   "start": 77.12,
+   "end": 85.955,
+   "show": "NASA、ローマン宇宙望遠鏡の初画像を公開",
+   "part": 4
+  },
+  {
+   "start": 86.205,
+   "end": 95.04,
+   "show": "最大100億ピクセル、暗黒物質・系外惑星探査へ",
+   "part": 4
+  },
+  {
+   "start": 96.09,
+   "end": 104.322,
+   "show": "注目はα-Ga₂O₃、理論値に迫る移動度",
+   "part": 5
+  },
+  {
+   "start": 104.572,
+   "end": 110.493,
+   "show": "今日も良い一日を。ラディでした",
+   "part": 5
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 16.663
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 17.713,
+   "end": 37.804
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 38.854,
+   "end": 57.924
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 58.974,
+   "end": 76.07
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 77.12,
+   "end": 95.04
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 96.09,
+   "end": 110.493
+  }
+ ],
+ "seconds": 111.99,
+ "made_at": "2026-12-09T05:33:15"
+}
