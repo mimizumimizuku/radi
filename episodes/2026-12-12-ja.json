@@ -1,0 +1,259 @@
+{
+ "title": "単層MoS₂トランジスタと、若い宇宙のブラックホール",
+ "opening": [
+  {
+   "say": "おはようございます、ラディです。十二月十二日、土曜日の朝のサイエンスニュースをお届けします。",
+   "show": "おはようございます、ラディです。12月12日（土）のサイエンスニュースです。"
+  },
+  {
+   "say": "今日は二次元半導体のトランジスタから、若い宇宙のブラックホールまで、四本をお伝えします。",
+   "show": "今日は二次元半導体からブラックホールまで4本です。"
+  }
+ ],
+ "news": [
+  {
+   "label": "単層MoS₂のゲートオールアラウンド・トランジスタで記録級性能",
+   "points": [
+    "窒素プラズマで硫黄を置換しHfO₂をALD成長",
+    "ゲート長50nmでオン電流846 μA/μm",
+    "サブスレッショルドスイング61 mV/dec"
+   ],
+   "details": [
+    "Nature Electronics掲載（12月11日）。IEDM 2026の成果を紹介する記事で、単層MoS₂の両面にピンホールフリーのHfO₂膜を形成した。",
+    "1V駆動でも262 μA/μm、DIBLは4 mV/Vと、微細化時の静電制御も良好と報告された。"
+   ],
+   "url": "https://www.nature.com/articles/s41928-026-01762-6",
+   "lines": [
+    {
+     "say": "一本目。原子一層の二硫化モリブデンを、ゲートが全周から囲むトランジスタで、記録級の性能が報告されました。",
+     "show": "単層MoS₂のGAAトランジスタで記録級性能（Nature Electronics）"
+    },
+    {
+     "say": "窒素プラズマで表面を整え、はくまくを両面に均一に形成することで、五十ナノメートルのゲート長でも強いオン電流が得られました。",
+     "show": "ゲート長50nmでオン電流846 μA/μm、SS 61 mV/dec"
+    }
+   ],
+   "link": {
+    "url": "https://www.nature.com/articles/s41928-026-01762-6",
+    "title": "Interfacing MoS2 with oxide dielectrics in gate-all-around transistors",
+    "site": "Nature Electronics",
+    "description": "単層MoS₂への酸化物誘電体の集積により、ゲート長50nmで高いオン電流と良好な静電制御を示した2D GAAトランジスタの成果を紹介する記事。"
+   }
+  },
+  {
+   "label": "GaN系HEMT、電流コラプスを抑えて高出力",
+   "points": [
+    "AlNバッファとSiN多層パッシベーションでトラップ低減",
+    "電流コラプス比9.6%（80Vバイアス）",
+    "出力59.8 W/mm、効率50.7%"
+   ],
+   "details": [
+    "西安電子科技大学などの成果をNature Electronicsが12月11日に紹介。SiC上に1350℃で成長したAlNバッファが土台。",
+    "GaNオーミックコンタクトの接触抵抗は0.12 Ω·mmまで低減された。"
+   ],
+   "url": "https://www.nature.com/articles/s41928-026-01761-7",
+   "lines": [
+    {
+     "say": "二本目は窒化ガリウム系の高速トランジスタです。電流が落ち込む現象を抑え、高出力を保つ工夫が報告されました。",
+     "show": "GaN系HEMTで電流コラプスを抑制（Nature Electronics）"
+    },
+    {
+     "say": "バッファ層とはくまくの保護層を最適化し、百三十ボルト駆動で高い出力と効率が得られたということです。",
+     "show": "出力59.8 W/mm、電力付加効率50.7%、コラプス比9.6%"
+    }
+   ],
+   "link": {
+    "url": "https://www.nature.com/articles/s41928-026-01761-7",
+    "title": "HEMTs that keep their current",
+    "site": "Nature Electronics",
+    "description": "AlNバッファとSiN多層パッシベーションによりトラップを減らし、電流コラプスを抑えつつ高出力を実現したGaN HEMTの成果を紹介する記事。"
+   }
+  },
+  {
+   "label": "積層MoS₂薄膜、室温でレーザー様発光",
+   "points": [
+    "単層MoS₂と有機スペーサーの超格子薄膜",
+    "室温・連続波でレーザー様の兆候",
+    "しきい値的変化は約1.4 nW"
+   ],
+   "details": [
+    "UCLAの成果がNature Communicationsに掲載され、Phys.orgが12月9日に報じた。溶液プロセスで大面積化も狙える。",
+    "発光強度の変化、線幅の狭窄、偏光選択がそろい、光増幅と整合するとされた。"
+   ],
+   "url": "https://phys.org/news/2026-12-stacked-nanosheets-laser-emission-ultralow.html",
+   "lines": [
+    {
+     "say": "三本目。原子層シートを積み重ねた二硫化モリブデンのはくまくが、室温でレーザーのような発光を示しました。",
+     "show": "積層MoS₂薄膜が室温でレーザー様発光（UCLA）"
+    },
+    {
+     "say": "必要な励起光はわずか約一・四ナノワットで、通信や光コンピューティング向けの小型光源につながる可能性があります。",
+     "show": "励起しきい値 約1.4 nW、室温・連続波"
+    }
+   ],
+   "link": {
+    "url": "https://phys.org/news/2026-12-stacked-nanosheets-laser-emission-ultralow.html",
+    "title": "Stacked nanosheets produce laser-like emission at ultralow power",
+    "site": "Phys.org",
+    "description": "UCLAが、単層MoS₂を積層した溶液プロセス薄膜で室温・連続波のレーザー様発光を極低励起パワーで示したNature Communicationsの成果を報じる記事。"
+   }
+  },
+  {
+   "label": "若い宇宙で最接近の超大質量ブラックホール対",
+   "points": [
+    "570光年差、宇宙年齢約20億年の時代",
+    "MG B2016+112を重力レンズで観測",
+    "各質量は太陽の1000万倍以上"
+   ],
+   "details": [
+    "NASAが12月9日に発表。Chandraの深いX線観測とVLT/MUSEのデータを組み合わせ、二つ目のブラックホールを確定した。",
+    "まだ重力的に束縛されておらず、合体までは約20億年かかるとみられる。"
+   ],
+   "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
+   "lines": [
+    {
+     "say": "四本目は宇宙の話題です。誕生から約二十億年の若い宇宙で、五百七十光年まで近づいたブラックホールの対が確認されました。",
+     "show": "570光年差のブラックホール対を確認（NASA Chandra）"
+    },
+    {
+     "say": "重力レンズを天然の拡大鏡として使い、ガスに隠れた二つ目の姿まで捉えた点が、今回の決め手になりました。",
+     "show": "重力レンズ＋Chandra深観測で二つ目を確定"
+    }
+   ],
+   "link": {
+    "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
+    "title": "NASA's Chandra Confirms Record-Breaking Black Hole Pair",
+    "site": "NASA Science",
+    "description": "NASAのChandra X線観測により、宇宙年齢約20億年の時代に570光年差まで近づいた超大質量ブラックホール対MG B2016+112が確定したことを伝える記事。"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "今日の注目は一本目。原子一層の材料をどう囲み、どう測るかが、次世代トランジスタの鍵になりそうです。",
+   "show": "注目は単層MoS₂ GAAトランジスタ。界面制御が鍵です。"
+  },
+  {
+   "say": "それでは、良い土曜日をお過ごしください。ラディでした。",
+   "show": "良い土曜日を。ラディでした。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "date": "2026-12-12",
+ "lang": "ja",
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 7.531,
+   "show": "おはようございます、ラディです。12月12日（土）のサイエンスニュースです。",
+   "part": 0
+  },
+  {
+   "start": 7.781,
+   "end": 14.329,
+   "show": "今日は二次元半導体からブラックホールまで4本です。",
+   "part": 0
+  },
+  {
+   "start": 15.379,
+   "end": 23.994,
+   "show": "単層MoS₂のGAAトランジスタで記録級性能（Nature Electronics）",
+   "part": 1
+  },
+  {
+   "start": 24.244,
+   "end": 34.054,
+   "show": "ゲート長50nmでオン電流846 μA/μm、SS 61 mV/dec",
+   "part": 1
+  },
+  {
+   "start": 35.104,
+   "end": 44.056,
+   "show": "GaN系HEMTで電流コラプスを抑制（Nature Electronics）",
+   "part": 2
+  },
+  {
+   "start": 44.306,
+   "end": 51.806,
+   "show": "出力59.8 W/mm、電力付加効率50.7%、コラプス比9.6%",
+   "part": 2
+  },
+  {
+   "start": 52.856,
+   "end": 60.541,
+   "show": "積層MoS₂薄膜が室温でレーザー様発光（UCLA）",
+   "part": 3
+  },
+  {
+   "start": 60.791,
+   "end": 69.069,
+   "show": "励起しきい値 約1.4 nW、室温・連続波",
+   "part": 3
+  },
+  {
+   "start": 70.119,
+   "end": 80.127,
+   "show": "570光年差のブラックホール対を確認（NASA Chandra）",
+   "part": 4
+  },
+  {
+   "start": 80.377,
+   "end": 88.632,
+   "show": "重力レンズ＋Chandra深観測で二つ目を確定",
+   "part": 4
+  },
+  {
+   "start": 89.682,
+   "end": 97.809,
+   "show": "注目は単層MoS₂ GAAトランジスタ。界面制御が鍵です。",
+   "part": 5
+  },
+  {
+   "start": 98.059,
+   "end": 101.635,
+   "show": "良い土曜日を。ラディでした。",
+   "part": 5
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 14.329
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 15.379,
+   "end": 34.054
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 35.104,
+   "end": 51.806
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 52.856,
+   "end": 69.069
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 70.119,
+   "end": 88.632
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 89.682,
+   "end": 101.635
+  }
+ ],
+ "seconds": 103.13,
+ "made_at": "2026-12-12T05:31:24"
+}
