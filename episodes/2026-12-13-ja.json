@@ -1,0 +1,263 @@
+{
+ "title": "圧力で近づく超伝導、光で書き換えるチップ",
+ "opening": [
+  {
+   "say": "おはようございます、ラディです。十二月十三日、日曜日の朝、材料と宇宙のニュースをお届けします。",
+   "show": "おはようございます、ラディです。12月13日・日曜日"
+  },
+  {
+   "say": "きょうは、はくまくの超伝導から、宇宙望遠鏡の到着まで、四つの話題です。",
+   "show": "薄膜の超伝導から宇宙望遠鏡まで、4つの話題"
+  }
+ ],
+ "news": [
+  {
+   "label": "ニッケル酸化物薄膜、圧力で液体窒素温度に迫る超伝導",
+   "points": [
+    "数nm厚のニッケル酸化物膜を90GPaまで加圧",
+    "超伝導を保つ温度が−196℃付近まで上昇",
+    "Nature誌、Stanford／SLACの研究"
+   ],
+   "details": [
+    "ダイヤモンドアンビルセルで加圧し、電気抵抗の変化を測定した。",
+    "膜を基板から剥がしてメンブレン化したことが高圧測定を可能にした。",
+    "応用はまだ遠く、チームはさらに高い圧力を目指している。"
+   ],
+   "url": "https://phys.org/news/2026-12-pressure-nickelate-superconductivity-liquid-nitrogen.html",
+   "lines": [
+    {
+     "say": "スタンフォードなどのチームが、数ナノメートル厚のニッケル酸化物のはくまくを、九十ギガパスカルまで加圧しました。",
+     "show": "ニッケル酸化物薄膜を90GPaまで加圧"
+    },
+    {
+     "say": "電気抵抗を測ると、超伝導を保てる温度が液体窒素の沸点、マイナス百九十六度近くまで上がったそうです。",
+     "show": "超伝導温度が−196℃付近まで上昇"
+    }
+   ],
+   "link": {
+    "url": "https://phys.org/news/2026-12-pressure-nickelate-superconductivity-liquid-nitrogen.html",
+    "title": "Pressure pushes nickelate superconductivity close to liquid nitrogen's boiling point",
+    "site": "Phys.org",
+    "description": "Stanford／SLACのチームがニッケル酸化物薄膜を90GPaまで加圧し、超伝導を保つ温度を液体窒素の沸点付近まで高めた。成果はNature誌に掲載された。"
+   }
+  },
+  {
+   "label": "光で書き換えるフォトニックチップ",
+   "points": [
+    "ニオブ酸リチウムのリング共振器を使用",
+    "光で書く・消す・書き直すが可能",
+    "状態は光を切った後も約1時間持続"
+   ],
+   "details": [
+    "光で材料の光学特性が変わる光屈折効果を利用した。",
+    "ミリ波信号を光信号へ変換する調整も示された。",
+    "成果はScience Advances誌に掲載された。"
+   ],
+   "url": "https://actu.epfl.ch/news/a-photonic-device-that-can-be-programmed-with-ligh/",
+   "lines": [
+    {
+     "say": "スイスのイーピーエフエルは、ニオブ酸リチウムのリング共振器を、光そのもので書き換える素子を示しました。",
+     "show": "EPFL、光で書き換えるフォトニック素子"
+    },
+    {
+     "say": "書き込んだ状態は光を切った後も一時間ほど保たれ、通信や信号処理への応用が期待されます。",
+     "show": "状態は約1時間保持、通信・信号処理へ"
+    }
+   ],
+   "link": {
+    "url": "https://actu.epfl.ch/news/a-photonic-device-that-can-be-programmed-with-ligh/",
+    "title": "A photonic device that can be programmed with light",
+    "site": "EPFL",
+    "description": "EPFLの研究チームが、光屈折効果を使って光だけで書き換えられるニオブ酸リチウムのフォトニック素子を実証した。"
+   }
+  },
+  {
+   "label": "炭素を少し加えた半導体に量子的な電気伝導",
+   "points": [
+    "Ge・Sn・C合金をシリコン基板上に成長",
+    "炭素は約800原子に1個で性質が変化",
+    "負の縦磁気抵抗と平面ホール効果を観測"
+   ],
+   "details": [
+    "独ユーリッヒ研とNTT物性科学基礎研究所の共同研究。",
+    "効果は極低温のみで、−248〜−233℃で消失する。",
+    "成果はAdvanced Materials誌に掲載された。"
+   ],
+   "url": "https://phys.org/news/2026-12-silicon-semiconductor-unusual-quantum-effects.html",
+   "lines": [
+    {
+     "say": "ドイツの研究所とエヌティーティーは、ゲルマニウムとスズに炭素を加えた合金を、シリコン基板の上に作りました。",
+     "show": "GeSnに炭素を加えた合金をSi基板上に成長"
+    },
+    {
+     "say": "八百原子に一個ほどの炭素で、磁場と電流の向きにより電気抵抗が下がる、珍しい振る舞いが見えたそうです。",
+     "show": "約800原子に1個の炭素で負の縦磁気抵抗"
+    }
+   ],
+   "link": {
+    "url": "https://phys.org/news/2026-12-silicon-semiconductor-unusual-quantum-effects.html",
+    "title": "Silicon-related semiconductor shows unusual quantum effects",
+    "site": "Phys.org",
+    "description": "ゲルマニウム・スズ・炭素の合金をシリコン基板上に成長させ、トポロジカル材料に特徴的な電気伝導の兆候を観測した。"
+   }
+  },
+  {
+   "label": "ローマン宇宙望遠鏡、観測軌道L2に到着",
+   "points": [
+    "12月8日、6秒の噴射でL2軌道へ",
+    "燃料使用は1kg未満",
+    "本格観測は2027年1月1日までに開始予定"
+   ],
+   "details": [
+    "地球から約160万kmの準ハロー軌道に入った。",
+    "12月7日には最初の画像が公開されている。",
+    "残燃料では20年超の運用可能性もあるとNASAは述べる。"
+   ],
+   "url": "https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2/",
+   "lines": [
+    {
+     "say": "ナサのローマン宇宙望遠鏡が、地球から約百六十万キロ離れた観測地点、エルツーに到着しました。",
+     "show": "ローマン望遠鏡、L2に到着"
+    },
+    {
+     "say": "最後の噴射はわずか六秒で、燃料は一キログラム未満。本格観測は来年一月一日までに始まる予定です。",
+     "show": "6秒噴射・燃料1kg未満、本格観測は2027年1月1日までに"
+    }
+   ],
+   "link": {
+    "url": "https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2/",
+    "title": "NASA’s Roman Completes Orbital Insertion Burn, Arrives at L2",
+    "site": "NASA Science",
+    "description": "NASAのローマン宇宙望遠鏡が6秒の噴射で太陽・地球系L2の観測軌道に到着し、本格観測は2027年1月1日までに始まる予定。"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "はくまくを剥がして測る工夫が、超伝導の限界を押し上げた一本でした。",
+   "show": "薄膜を剥がして測る工夫が限界を押し上げた"
+  },
+  {
+   "say": "それでは、よい日曜日をお過ごしください。ラディでした。",
+   "show": "よい日曜日を。ラディでした。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "date": "2026-12-13",
+ "lang": "ja",
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 8.646,
+   "show": "おはようございます、ラディです。12月13日・日曜日",
+   "part": 0
+  },
+  {
+   "start": 8.896,
+   "end": 14.794,
+   "show": "薄膜の超伝導から宇宙望遠鏡まで、4つの話題",
+   "part": 0
+  },
+  {
+   "start": 15.844,
+   "end": 23.692,
+   "show": "ニッケル酸化物薄膜を90GPaまで加圧",
+   "part": 1
+  },
+  {
+   "start": 23.942,
+   "end": 32.115,
+   "show": "超伝導温度が−196℃付近まで上昇",
+   "part": 1
+  },
+  {
+   "start": 33.165,
+   "end": 40.573,
+   "show": "EPFL、光で書き換えるフォトニック素子",
+   "part": 2
+  },
+  {
+   "start": 40.823,
+   "end": 47.881,
+   "show": "状態は約1時間保持、通信・信号処理へ",
+   "part": 2
+  },
+  {
+   "start": 48.931,
+   "end": 56.536,
+   "show": "GeSnに炭素を加えた合金をSi基板上に成長",
+   "part": 3
+  },
+  {
+   "start": 56.786,
+   "end": 64.425,
+   "show": "約800原子に1個の炭素で負の縦磁気抵抗",
+   "part": 3
+  },
+  {
+   "start": 65.475,
+   "end": 73.37,
+   "show": "ローマン望遠鏡、L2に到着",
+   "part": 4
+  },
+  {
+   "start": 73.62,
+   "end": 82.049,
+   "show": "6秒噴射・燃料1kg未満、本格観測は2027年1月1日までに",
+   "part": 4
+  },
+  {
+   "start": 83.099,
+   "end": 88.265,
+   "show": "薄膜を剥がして測る工夫が限界を押し上げた",
+   "part": 5
+  },
+  {
+   "start": 88.515,
+   "end": 92.254,
+   "show": "よい日曜日を。ラディでした。",
+   "part": 5
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 14.794
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 15.844,
+   "end": 32.115
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 33.165,
+   "end": 47.881
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 48.931,
+   "end": 64.425
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 65.475,
+   "end": 82.049
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 83.099,
+   "end": 92.254
+  }
+ ],
+ "seconds": 93.75,
+ "made_at": "2026-12-13T05:31:35"
+}
