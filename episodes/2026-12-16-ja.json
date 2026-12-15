@@ -1,0 +1,263 @@
+{
+ "title": "抵抗500万倍の薄膜と、太陽系の果ての糸",
+ "opening": [
+  {
+   "say": "おはようございます、ラディです。十二月十六日、水曜日の朝、材料と宇宙のニュースをお届けします。",
+   "show": "おはようございます、ラディです。12月16日（水）の朝のサイエンスニュースです。"
+  },
+  {
+   "say": "きょうは、電気抵抗が大きく変わるはくまくから、太陽系の果ての新しい姿まで、四本です。",
+   "show": "薄膜の巨大な抵抗変化から太陽系の果てまで、4本です。"
+  }
+ ],
+ "news": [
+  {
+   "label": "半導体薄膜、抵抗が約500万倍変化",
+   "points": [
+    "Science Tokyo、(Pb,Sn)Se薄膜",
+    "冷却で3D→2Dへ約98%転移",
+    "抵抗比4.9×10⁶、加熱で可逆"
+   ],
+   "details": [
+    "Seフラックスアニールを追加し、Sn組成を50%から58%へ高めた均一な薄膜で実現した。",
+    "従来の薄膜では導電性の3D相が残り抵抗比は約10³にとどまっていた。",
+    "電子スイッチや相変化メモリへの応用が期待される。"
+   ],
+   "url": "https://techxplore.com/news/2026-12-semiconductor-boosts-resistance-millionfold-3d.html",
+   "lines": [
+    {
+     "say": "東京科学大学のチームは、鉛とすずとセレンの半導体はくまくで、電気抵抗が約五百万倍変わる現象を示しました。",
+     "show": "Science Tokyo、(Pb,Sn)Se薄膜で抵抗が約500万倍変化"
+    },
+    {
+     "say": "冷やすと結晶が三次元から層状の二次元へほぼ完全に変わり、温めると戻るため、次世代メモリへの応用が期待されます。",
+     "show": "冷却で3D→2Dへ98%転移、加熱で可逆。相変化メモリへ"
+    }
+   ],
+   "link": {
+    "url": "https://techxplore.com/news/2026-12-semiconductor-boosts-resistance-millionfold-3d.html",
+    "title": "Semiconductor film boosts its resistance nearly five millionfold by switching from 3D to 2D",
+    "site": "Tech Xplore",
+    "description": "Science Tokyoの(Pb,Sn)Se半導体薄膜が、3Dと2Dの結晶構造の可逆転移により約500万倍の電気抵抗変化を示した。"
+   }
+  },
+  {
+   "label": "酸化膜の隙間で育てる4ビットメモリ",
+   "points": [
+    "KAISTなど、SnSナノピラー",
+    "直径10nm未満、250℃で成長",
+    "16状態で4ビット相当"
+   ],
+   "details": [
+    "酸化アルミニウム層の微小な隙間を通った硫黄が下のSnと反応し、柱状構造が育つ。",
+    "オン／オフ電流比は約10万で、100素子のアレイでも安定動作を示した。",
+    "既存回路の上にメモリを積む3D集積への応用が見込まれる。"
+   ],
+   "url": "https://phys.org/news/2026-12-team-harnesses-tiny-chipmaking-defects.html",
+   "lines": [
+    {
+     "say": "韓国のカイストなどは、酸化膜の小さな隙間を型に使い、直径十ナノメートル未満の半導体の柱を低温で育てました。",
+     "show": "KAIST、酸化膜の隙間で10nm未満のSnSナノピラーを250℃成長"
+    },
+    {
+     "say": "一つの素子で十六の状態を区別でき、四ビット分を保存できるため、回路の上にメモリを積む技術につながります。",
+     "show": "16状態で4ビット相当、オン／オフ比は約10万"
+    }
+   ],
+   "link": {
+    "url": "https://phys.org/news/2026-12-team-harnesses-tiny-chipmaking-defects.html",
+    "title": "Team harnesses tiny chipmaking defects to build 4-bit memory cells",
+    "site": "Phys.org",
+    "description": "KAISTなどの国際チームが酸化膜の欠陥である隙間を利用し、10nm未満のSnS構造を低温成長させて4ビット相当のメモリ素子を実証した。"
+   }
+  },
+  {
+   "label": "125年前のDrude模型、特定条件で破綻",
+   "points": [
+    "UC Riverside、Physical Review A",
+    "低周波s偏光エバネッセント波",
+    "カシミール力の食い違いを説明か"
+   ],
+   "details": [
+    "Drude模型は1900年に提案され、金属の誘電率と電磁波の反射を記述してきた。",
+    "測定された反射磁場は模型の予測と一致しなかった。",
+    "低周波の光と金属表面の相互作用全般にも影響しうる。"
+   ],
+   "url": "https://phys.org/news/2026-12-year-theory-metals.html",
+   "lines": [
+    {
+     "say": "金属表面で光がどう反射するかを表す、百二十五年前のドルーデ模型が、ある条件では成り立たないことが示されました。",
+     "show": "125年前のDrude模型、特定条件で破綻"
+    },
+    {
+     "say": "低周波のエバネッセント波の反射が予測とずれ、量子現象カシミール力の長年の食い違いを説明できる可能性があります。",
+     "show": "s偏光エバネッセント波の反射が予測と不一致、カシミール問題へ"
+    }
+   ],
+   "link": {
+    "url": "https://phys.org/news/2026-12-year-theory-metals.html",
+    "title": "New experiment challenges 125-year-old theory of how light reflects off metals",
+    "site": "Phys.org",
+    "description": "UC Riversideの実験で、低周波s偏光エバネッセント波の金属表面での反射がDrude模型の予測と合わず、カシミール力の矛盾の説明につながる可能性が示された。"
+   }
+  },
+  {
+   "label": "NASA IMAP、太陽系の縁に新構造",
+   "points": [
+    "IMAP、最初の6か月の観測",
+    "ヘリオスフィア縁にフィラメント",
+    "2つの星間雲の合流点に位置"
+   ],
+   "details": [
+    "ヘリオスフィアは太陽が作る泡で、太陽系を有害な放射線や粒子から守っている。",
+    "縁は波打っており、時間とともに変化することが示唆された。",
+    "IMAPは地球から太陽方向へ約100万マイルのラグランジュ点L1で観測している。"
+   ],
+   "url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
+   "lines": [
+    {
+     "say": "ナサの探査機アイマップは、太陽系を包む泡、ヘリオスフィアの縁に、糸のような新しい構造を見つけました。",
+     "show": "NASA IMAP、ヘリオスフィア縁に「フィラメント」構造"
+    },
+    {
+     "say": "縁は波打って時間とともに変わるらしく、私たちが二つの星間雲の合流点にあることも、より正確に分かりました。",
+     "show": "縁は波打って変化、太陽系は2つの星間雲の合流点に"
+    }
+   ],
+   "link": {
+    "url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
+    "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
+    "site": "NASA Science",
+    "description": "NASAのIMAPが最初の6か月でヘリオスフィアの縁にフィラメントなどの新構造を見つけ、太陽系が2つの星間雲の合流点にあることをより正確に示した。"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "抵抗が五百万倍も変わるはくまくは、構造の転移をどこまで完全に進めるかが鍵だとよく分かりますね。",
+   "show": "薄膜の抵抗変化は、構造転移の完全さが鍵でした。"
+  },
+  {
+   "say": "それでは、きょうもよい一日を。ラディでした。",
+   "show": "それでは、よい一日を。ラディでした。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "date": "2026-12-16",
+ "lang": "ja",
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 8.588,
+   "show": "おはようございます、ラディです。12月16日（水）の朝のサイエンスニュースです。",
+   "part": 0
+  },
+  {
+   "start": 8.838,
+   "end": 15.92,
+   "show": "薄膜の巨大な抵抗変化から太陽系の果てまで、4本です。",
+   "part": 0
+  },
+  {
+   "start": 16.97,
+   "end": 26.211,
+   "show": "Science Tokyo、(Pb,Sn)Se薄膜で抵抗が約500万倍変化",
+   "part": 1
+  },
+  {
+   "start": 26.461,
+   "end": 35.215,
+   "show": "冷却で3D→2Dへ98%転移、加熱で可逆。相変化メモリへ",
+   "part": 1
+  },
+  {
+   "start": 36.265,
+   "end": 45.379,
+   "show": "KAIST、酸化膜の隙間で10nm未満のSnSナノピラーを250℃成長",
+   "part": 2
+  },
+  {
+   "start": 45.629,
+   "end": 53.849,
+   "show": "16状態で4ビット相当、オン／オフ比は約10万",
+   "part": 2
+  },
+  {
+   "start": 54.899,
+   "end": 63.943,
+   "show": "125年前のDrude模型、特定条件で破綻",
+   "part": 3
+  },
+  {
+   "start": 64.193,
+   "end": 72.692,
+   "show": "s偏光エバネッセント波の反射が予測と不一致、カシミール問題へ",
+   "part": 3
+  },
+  {
+   "start": 73.742,
+   "end": 81.602,
+   "show": "NASA IMAP、ヘリオスフィア縁に「フィラメント」構造",
+   "part": 4
+  },
+  {
+   "start": 81.852,
+   "end": 90.164,
+   "show": "縁は波打って変化、太陽系は2つの星間雲の合流点に",
+   "part": 4
+  },
+  {
+   "start": 91.214,
+   "end": 98.877,
+   "show": "薄膜の抵抗変化は、構造転移の完全さが鍵でした。",
+   "part": 5
+  },
+  {
+   "start": 99.127,
+   "end": 102.053,
+   "show": "それでは、よい一日を。ラディでした。",
+   "part": 5
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 15.92
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 16.97,
+   "end": 35.215
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 36.265,
+   "end": 53.849
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 54.899,
+   "end": 72.692
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 73.742,
+   "end": 90.164
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 91.214,
+   "end": 102.053
+  }
+ ],
+ "seconds": 103.55,
+ "made_at": "2026-12-16T05:35:17"
+}
