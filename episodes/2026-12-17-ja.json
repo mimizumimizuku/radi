@@ -1,0 +1,263 @@
+{
+ "title": "欠陥を活かすメモリと、光る地球の海",
+ "opening": [
+  {
+   "say": "おはようございます、ラディです。十二月十七日、木曜日の朝のサイエンスニュースをお届けします。",
+   "show": "おはようございます、ラディです。12月17日（木）の朝のサイエンスニュースです。"
+  },
+  {
+   "say": "今日は半導体メモリ、超伝導材料、量子ビット、そして地球の海の光まで、四つの話題です。",
+   "show": "半導体・超伝導・量子ビット・宇宙の4本です。"
+  }
+ ],
+ "news": [
+  {
+   "label": "酸化膜の欠陥で4ビットメモリ",
+   "points": [
+    "SnSナノピラーは直径10nm未満",
+    "250°Cで回路上に直接成長",
+    "16の抵抗状態で4ビット相当"
+   ],
+   "details": [
+    "KAISTなど国際チームは、酸化アルミニウム層の微小な隙間を硫黄の通り道兼テンプレートにし、Sn薄膜からSnSピラーを成長させた。",
+    "1インチウェハ全面で均一に成長し、薄膜転写なしで既存回路の上にメモリを積む3次元集積への応用が期待される。",
+    "成果はNature Nanotechnologyに掲載された。"
+   ],
+   "url": "https://phys.org/news/2026-12-team-harnesses-tiny-chipmaking-defects.html",
+   "lines": [
+    {
+     "say": "韓国カイストなどのチームは、酸化膜の小さな隙間を型にして、直径十ナノメートル未満の半導体ピラーを育てました。",
+     "show": "KAISTなど、酸化膜の隙間を型に直径10nm未満のSnSピラーを成長"
+    },
+    {
+     "say": "抵抗の状態を十六段階に分け、一つのセルで四ビット分を記録。オンとオフの電流比は約十万倍でした。",
+     "show": "16の抵抗状態で4ビット相当、オン／オフ電流比は約10万倍"
+    }
+   ],
+   "link": {
+    "url": "https://phys.org/news/2026-12-team-harnesses-tiny-chipmaking-defects.html",
+    "title": "Team harnesses tiny chipmaking defects to build 4-bit memory cells",
+    "site": "Phys.org",
+    "description": "KAISTなどのチームが酸化膜の欠陥を型にSnSナノピラーを低温成長し、1セルで4ビット相当を記録するメモリを実証した。"
+   }
+  },
+  {
+   "label": "AIが見つけた新しい超伝導体",
+   "points": [
+    "候補はPtPb3Bi",
+    "予測2.93K、実測2.98K",
+    "約185,000の結晶構造を探索"
+   ],
+   "details": [
+    "コーネル大学などのモデルは1世紀分の超伝導実験データで学習し、電子親和力の差が重要な手がかりだと突き止めた。",
+    "プリンストン大学が結晶を育てて測定し、予測と実測がよく一致した。同じ原子配列でさらに3種の超伝導体も見つかっている。",
+    "成果はNature Materialsに掲載された。"
+   ],
+   "url": "https://phys.org/news/2026-12-chemical-clue-custom-ai-family.html",
+   "lines": [
+    {
+     "say": "コーネル大学などの機械学習モデルは、約十八万五千の結晶構造から、白金・鉛・ビスマスの化合物を候補に挙げました。",
+     "show": "AIが約18万5000構造からPtPb3Biを候補に選定"
+    },
+    {
+     "say": "予測した超伝導転移温度は二点九三ケルビン、実測は二点九八ケルビンと、見事に一致しました。",
+     "show": "予測2.93K、実測2.98Kでほぼ一致"
+    }
+   ],
+   "link": {
+    "url": "https://phys.org/news/2026-12-chemical-clue-custom-ai-family.html",
+    "title": "Chemical clue leads custom AI model to new family of superconductors",
+    "site": "Phys.org",
+    "description": "機械学習モデルがPtPb3Biの超伝導を予測し、実測の転移温度2.98Kが予測2.93Kとよく一致した。"
+   }
+  },
+  {
+   "label": "X線で量子ビットの埋もれた欠陥を見る",
+   "points": [
+    "共鳴X線反射率で非破壊測定",
+    "AlOx層は深さで原子配置が変化",
+    "コヒーレンス時間への手がかり"
+   ],
+   "details": [
+    "SLACのチームは、超伝導量子ビットのジョセフソン接合で、アルミニウム電極に挟まれた数nmの酸化アルミニウム層を調べた。",
+    "上部では酸素6配位、下部では4配位が多く、層が均一でないことが分かった。",
+    "成果はPhysical Review Appliedに掲載された。"
+   ],
+   "url": "https://phys.org/news/2026-12-ray-method-reveals-hidden-defects.html",
+   "lines": [
+    {
+     "say": "スラック研究所は、エネルギーを合わせたエックス線で、量子ビット内部に埋もれた酸化アルミニウム層を壊さず調べました。",
+     "show": "SLAC、共鳴X線反射率で埋もれたAlOx層を非破壊測定"
+    },
+    {
+     "say": "層の上部と下部では原子の並びが異なり、この不均一さが量子状態の寿命に関わる可能性があります。",
+     "show": "深さで原子配置が変化、コヒーレンス時間との関係に手がかり"
+    }
+   ],
+   "link": {
+    "url": "https://phys.org/news/2026-12-ray-method-reveals-hidden-defects.html",
+    "title": "X-ray method reveals hidden defects in qubits",
+    "site": "Phys.org",
+    "description": "SLACが共鳴X線反射率で量子ビット接合の埋もれた酸化物層を非破壊で調べ、深さ方向の構造の違いを明らかにした。"
+   }
+  },
+  {
+   "label": "遠くから見た地球の海のきらめき",
+   "points": [
+    "OSIRIS-APEXが地球を観測",
+    "約1600万km先から海の反射光",
+    "成果はNatureに12月16日掲載"
+   ],
+   "details": [
+    "小惑星アポフィスへ向かうNASAのOSIRIS-APEXは、地球スイングバイの接近時に三日月状の地球を分光観測した。",
+    "海面で反射した太陽光のきらめきがはっきり捉えられ、従来欠けていた角度・波長のデータを補った。",
+    "将来のHabitable Worlds Observatoryで系外惑星の海を探す際のモデル改善に役立つ。"
+   ],
+   "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
+   "lines": [
+    {
+     "say": "ナサの探査機オシリス・エイペックスは、約一千六百万キロメートル先から、地球の海で反射した太陽光を捉えました。",
+     "show": "OSIRIS-APEX、約1600万km先から地球の海の反射光を検出"
+    },
+    {
+     "say": "系外惑星でも同じきらめきが見えれば、海がある手がかりになります。将来の望遠鏡の練習観測です。",
+     "show": "系外惑星の海探しの手がかりに、将来望遠鏡の予行演習"
+    }
+   ],
+   "link": {
+    "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
+    "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
+    "site": "NASA Science",
+    "description": "OSIRIS-APEXが遠方から地球の海の反射光を捉え、系外惑星で海を探す手法の検証になった。成果はNatureに掲載。"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "欠陥を消すのではなく、型として使う発想が、メモリの作り方を変えるかもしれませんね。",
+   "show": "欠陥を型として使う発想に注目です。"
+  },
+  {
+   "say": "それでは、今日も良い一日を。ラディでした。",
+   "show": "今日も良い一日を。ラディでした。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "date": "2026-12-17",
+ "lang": "ja",
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 7.67,
+   "show": "おはようございます、ラディです。12月17日（木）の朝のサイエンスニュースです。",
+   "part": 0
+  },
+  {
+   "start": 7.92,
+   "end": 15.513,
+   "show": "半導体・超伝導・量子ビット・宇宙の4本です。",
+   "part": 0
+  },
+  {
+   "start": 16.563,
+   "end": 25.19,
+   "show": "KAISTなど、酸化膜の隙間を型に直径10nm未満のSnSピラーを成長",
+   "part": 1
+  },
+  {
+   "start": 25.44,
+   "end": 33.578,
+   "show": "16の抵抗状態で4ビット相当、オン／オフ電流比は約10万倍",
+   "part": 1
+  },
+  {
+   "start": 34.628,
+   "end": 44.682,
+   "show": "AIが約18万5000構造からPtPb3Biを候補に選定",
+   "part": 2
+  },
+  {
+   "start": 44.932,
+   "end": 53.013,
+   "show": "予測2.93K、実測2.98Kでほぼ一致",
+   "part": 2
+  },
+  {
+   "start": 54.063,
+   "end": 62.341,
+   "show": "SLAC、共鳴X線反射率で埋もれたAlOx層を非破壊測定",
+   "part": 3
+  },
+  {
+   "start": 62.591,
+   "end": 69.963,
+   "show": "深さで原子配置が変化、コヒーレンス時間との関係に手がかり",
+   "part": 3
+  },
+  {
+   "start": 71.013,
+   "end": 79.848,
+   "show": "OSIRIS-APEX、約1600万km先から地球の海の反射光を検出",
+   "part": 4
+  },
+  {
+   "start": 80.098,
+   "end": 87.889,
+   "show": "系外惑星の海探しの手がかりに、将来望遠鏡の予行演習",
+   "part": 4
+  },
+  {
+   "start": 88.939,
+   "end": 95.382,
+   "show": "欠陥を型として使う発想に注目です。",
+   "part": 5
+  },
+  {
+   "start": 95.632,
+   "end": 98.558,
+   "show": "今日も良い一日を。ラディでした。",
+   "part": 5
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 15.513
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 16.563,
+   "end": 33.578
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 34.628,
+   "end": 53.013
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 54.063,
+   "end": 69.963
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 71.013,
+   "end": 87.889
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 88.939,
+   "end": 98.558
+  }
+ ],
+ "seconds": 100.06,
+ "made_at": "2026-12-17T05:31:27"
+}
