@@ -1,0 +1,263 @@
+{
+ "title": "空の電子状態と氷点近くの超伝導",
+ "opening": [
+  {
+   "say": "おはようございます、ラディです。十二月十八日、金曜日の朝のサイエンスニュースをお届けします。",
+   "show": "おはようございます、ラディです。12月18日（金）の朝のサイエンスニュースです。"
+  },
+  {
+   "say": "今日は電子状態の計測、超伝導、材料開発のエーアイ、そして気象衛星の半導体の四本です。",
+   "show": "今日は電子状態計測、超伝導、材料AI、気象衛星の半導体の4本です。"
+  }
+ ],
+ "news": [
+  {
+   "label": "空の電子状態を98meVで見る",
+   "points": [
+    "千葉大などがLEIPS装置を改良",
+    "エネルギー分解能98meVを達成",
+    "有機半導体・分子薄膜の測定に期待"
+   ],
+   "details": [
+    "静電モノクロメーター付きの低エネルギー電子源などを組み合わせ、逆光電子分光で初めて0.1eVを下回る分解能を実現した。",
+    "有機半導体・銅フタロシアニンでは従来の約350meVから190meVへ改善し、LUMO近傍の微細な特徴を区別できた。",
+    "147meV・14分という実用的な条件でも測定できる。"
+   ],
+   "url": "https://phys.org/news/2026-12-electronic-states.html",
+   "lines": [
+    {
+     "say": "千葉大学などのチームが、材料の空の電子状態を測る低エネルギー逆光電子分光装置を改良し、分解能九十八ミリエレクトロンボルトを達成しました。",
+     "show": "千葉大などがLEIPSを改良し、分解能98meVを達成しました。"
+    },
+    {
+     "say": "零点一エレクトロンボルトの壁を初めて下回り、有機半導体や分子はくまくの電荷輸送をより細かく調べられるようになります。",
+     "show": "0.1eVの壁を初めて突破。有機半導体や分子薄膜の電荷輸送解析に期待されます。"
+    }
+   ],
+   "link": {
+    "url": "https://phys.org/news/2026-12-electronic-states.html",
+    "title": "Seeing empty electronic states more clearly than ever",
+    "site": "Phys.org",
+    "description": "千葉大学などが低エネルギー逆光電子分光（LEIPS）の分解能を98meVまで高め、0.1eVの壁を初めて下回った研究を紹介する記事。"
+   }
+  },
+  {
+   "label": "氷点近くで超伝導を再現",
+   "points": [
+    "ランタン・スカンジウム水素化物",
+    "258〜267Kで超伝導（4試料）",
+    "FIBで試料作製を標準化"
+   ],
+   "details": [
+    "超高圧技術と精密微細加工を組み合わせ、La-Sc-H系で約270K近くの超伝導を再現性よく観測した。",
+    "スカンジウムを含まない参照試料は250K以下でのみ超伝導になった。",
+    "どの結晶相が超伝導を担うかは未解明で、試料の純度向上が今後の課題とされる。"
+   ],
+   "url": "https://phys.org/news/2026-12-superconductivity-high-pressure-hydrides-ice.html",
+   "lines": [
+    {
+     "say": "マックス・プランク研究所のチームが、超高圧下のランタンとスカンジウムの水素化物で、氷点近くの超伝導を再現性よく確認しました。",
+     "show": "超高圧下のLa-Sc水素化物で、氷点近くの超伝導を再現性よく確認しました。"
+    },
+    {
+     "say": "四つの試料が二百五十八から二百六十七ケルビンで超伝導になり、集束イオンビームによる精密な試料作製が鍵でした。",
+     "show": "4試料が258〜267Kで超伝導。FIBによる精密な試料作製が鍵でした。"
+    }
+   ],
+   "link": {
+    "url": "https://phys.org/news/2026-12-superconductivity-high-pressure-hydrides-ice.html",
+    "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
+    "site": "Phys.org",
+    "description": "Nature掲載の研究で、高圧下のLa-Sc水素化物が258〜267Kで超伝導になることを、FIBを用いた標準化された作製法で再現性よく確認した。"
+   }
+  },
+  {
+   "label": "材料開発AI「NIMO」が進化",
+   "points": [
+    "NIMSがNIMOシリーズを拡張",
+    "LLMが次の実験条件を提案",
+    "プログラミング不要のDesktopも"
+   ],
+   "details": [
+    "研究目的・過去の結果・テキスト評価をもとに、LLMが次に試す実験条件候補を提案する機能が加わった。",
+    "NIMO DesktopはGUIのみで提案の受領と結果入力ができ、手作業の実験にもAIを導入できる。",
+    "NIMO Controllerは自然言語の指示から実験手順を作成し、装置と解析を連携させて実行する。"
+   ],
+   "url": "https://phys.org/news/2026-12-nimo-series-ai-accessible-materials.html",
+   "lines": [
+    {
+     "say": "物質・材料研究機構が、材料開発を支援するソフトウエア「ニモ」を拡張し、大規模言語モデルが次の実験条件を提案できるようにしました。",
+     "show": "NIMSが材料開発ソフト「NIMO」を拡張。LLMが次の実験条件を提案します。"
+    },
+    {
+     "say": "プログラミング不要のデスクトップ版や、自然言語の指示で装置を連携させるコントローラーも加わり、手作業の実験にも導入しやすくなります。",
+     "show": "プログラミング不要のDesktop版と、装置連携用Controllerも追加されました。"
+    }
+   ],
+   "link": {
+    "url": "https://phys.org/news/2026-12-nimo-series-ai-accessible-materials.html",
+    "title": "The NIMO series makes AI more accessible in materials development",
+    "site": "Phys.org",
+    "description": "NIMSの材料開発支援ソフトウェアNIMOにLLMによる実験条件提案、プログラミング不要のDesktop、装置連携用Controllerが追加された。"
+   }
+  },
+  {
+   "label": "半導体ダイオードが気象衛星へ",
+   "points": [
+    "欧州気象衛星Metop-SGB1",
+    "ショットキーダイオードを搭載",
+    "降水・水蒸気観測に活用"
+   ],
+   "details": [
+    "Metop-SGB1は高度800km超の極軌道から、風・降水・湿度・土壌水分・海氷などを観測する計画。",
+    "マイクロ波イメージャーの受信機には、Chalmers工科大学で開発・製造されたショットキーダイオードが組み込まれている。",
+    "高周波信号を処理しやすい低周波へ変換し、天気予報と気候モデルの改善につなげる。"
+   ],
+   "url": "https://phys.org/news/2026-12-semiconductor-technology-space-aboard-european.html",
+   "lines": [
+    {
+     "say": "ヨーロッパの気象衛星メトープ・エスジービーワンに、チャルマース工科大学で開発された半導体のショットキーダイオードが搭載されました。",
+     "show": "欧州気象衛星Metop-SGB1に、Chalmers開発のショットキーダイオードが搭載されました。"
+    },
+    {
+     "say": "高周波の信号を処理しやすい周波数へ変換し、降水や水蒸気の観測を通じて、天気予報と気候モデルの改善に役立てられます。",
+     "show": "高周波信号を変換し、降水・水蒸気観測から予報と気候モデルの改善へつなげます。"
+    }
+   ],
+   "link": {
+    "url": "https://phys.org/news/2026-12-semiconductor-technology-space-aboard-european.html",
+    "title": "Semiconductor technology heads into space aboard new European weather satellite",
+    "site": "Phys.org",
+    "description": "欧州気象衛星Metop-SGB1のマイクロ波観測装置に、Chalmers工科大学開発のショットキーダイオードが搭載され、降水や水蒸気の観測に使われる。"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "氷点近くの超伝導は、作り方を標準化して他の研究室でも確かめられる形にした点が、今回いちばんの進歩だと感じます。",
+   "show": "氷点近くの超伝導は、作製法の標準化で検証可能にした点が大きな進歩です。"
+  },
+  {
+   "say": "以上、ラディでした。よい金曜日をお過ごしください。",
+   "show": "以上、ラディでした。よい金曜日を。"
+  }
+ ],
+ "highlight": 1,
+ "format": "monoradio/news-1",
+ "date": "2026-12-18",
+ "lang": "ja",
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 7.717,
+   "show": "おはようございます、ラディです。12月18日（金）の朝のサイエンスニュースです。",
+   "part": 0
+  },
+  {
+   "start": 7.967,
+   "end": 15.548,
+   "show": "今日は電子状態計測、超伝導、材料AI、気象衛星の半導体の4本です。",
+   "part": 0
+  },
+  {
+   "start": 16.598,
+   "end": 28.301,
+   "show": "千葉大などがLEIPSを改良し、分解能98meVを達成しました。",
+   "part": 1
+  },
+  {
+   "start": 28.551,
+   "end": 37.793,
+   "show": "0.1eVの壁を初めて突破。有機半導体や分子薄膜の電荷輸送解析に期待されます。",
+   "part": 1
+  },
+  {
+   "start": 38.843,
+   "end": 48.99,
+   "show": "超高圧下のLa-Sc水素化物で、氷点近くの超伝導を再現性よく確認しました。",
+   "part": 2
+  },
+  {
+   "start": 49.24,
+   "end": 58.47,
+   "show": "4試料が258〜267Kで超伝導。FIBによる精密な試料作製が鍵でした。",
+   "part": 2
+  },
+  {
+   "start": 59.52,
+   "end": 71.176,
+   "show": "NIMSが材料開発ソフト「NIMO」を拡張。LLMが次の実験条件を提案します。",
+   "part": 3
+  },
+  {
+   "start": 71.426,
+   "end": 81.19,
+   "show": "プログラミング不要のDesktop版と、装置連携用Controllerも追加されました。",
+   "part": 3
+  },
+  {
+   "start": 82.24,
+   "end": 91.168,
+   "show": "欧州気象衛星Metop-SGB1に、Chalmers開発のショットキーダイオードが搭載されました。",
+   "part": 4
+  },
+  {
+   "start": 91.418,
+   "end": 101.171,
+   "show": "高周波信号を変換し、降水・水蒸気観測から予報と気候モデルの改善へつなげます。",
+   "part": 4
+  },
+  {
+   "start": 102.221,
+   "end": 111.694,
+   "show": "氷点近くの超伝導は、作製法の標準化で検証可能にした点が大きな進歩です。",
+   "part": 5
+  },
+  {
+   "start": 111.944,
+   "end": 115.543,
+   "show": "以上、ラディでした。よい金曜日を。",
+   "part": 5
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 15.548
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 16.598,
+   "end": 37.793
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 38.843,
+   "end": 58.47
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 59.52,
+   "end": 81.19
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 82.24,
+   "end": 101.171
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 102.221,
+   "end": 115.543
+  }
+ ],
+ "seconds": 117.04,
+ "made_at": "2026-12-18T05:35:30"
+}
