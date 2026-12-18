@@ -1,0 +1,263 @@
+{
+ "title": "薄膜の千倍応答と宇宙最初の星",
+ "opening": [
+  {
+   "say": "おはようございます、ラディです。十二月十九日、土曜日の朝のサイエンスニュースをお届けします。",
+   "show": "12月19日（土）のサイエンスニュースです。"
+  },
+  {
+   "say": "今日は、はくまくの電気と光の応答から、宇宙で最初に生まれた星の手がかりまで、四本を紹介します。",
+   "show": "薄膜から宇宙最初の星まで4本を紹介します。"
+  }
+ ],
+ "news": [
+  {
+   "label": "ニオブ酸カリウム薄膜、電気光学効果が約1000倍",
+   "points": [
+    "髪の約1/2000の厚さ",
+    "低温で従来結晶の約1000倍",
+    "シリコン上成長も報告"
+   ],
+   "details": [
+    "ペンシルベニア州立大学などが発表した。",
+    "ひずみで電気分極が揺れ、応答が強まった。",
+    "産業用条件での検証は今後の課題。"
+   ],
+   "url": "https://www.psu.edu/news/earth-and-mineral-sciences/story/crystalline-film-may-help-improve-energy-efficient-computing",
+   "lines": [
+    {
+     "say": "ペンシルベニア州立大学などは、髪の毛の二千分の一ほどの厚さのニオブ酸カリウムのはくまくで、電気で光の進み方を変える効果を強めました。",
+     "show": "ニオブ酸カリウム薄膜で電気光学効果を強化"
+    },
+    {
+     "say": "低温では従来のニオブ酸リチウムのおよそ千倍の応答を示し、別の研究ではシリコンの上に結晶を育てることにも成功しています。",
+     "show": "低温で従来結晶の約1000倍"
+    }
+   ],
+   "link": {
+    "url": "https://www.psu.edu/news/earth-and-mineral-sciences/story/crystalline-film-may-help-improve-energy-efficient-computing",
+    "title": "Crystalline film may help improve energy-efficient computing",
+    "site": "Penn State University",
+    "description": "ニオブ酸カリウム薄膜が低温で約1000倍の電気光学効果を示した。"
+   }
+  },
+  {
+   "label": "ロボットで2次元半導体を移す自動転写",
+   "points": [
+    "2インチ規模で全乾式転写",
+    "MoS2素子720個で歩留まり95%超",
+    "最大20層の積層も実証"
+   ],
+   "details": [
+    "東南大学などがNature Electronicsに発表した。",
+    "粘着力が変わる界面層と力の制御を組み合わせた。",
+    "量産適用は今後の課題である。"
+   ],
+   "url": "https://www.nature.com/articles/s41928-026-01747-5?utm_source=csbuddy.dev&utm_medium=referral&utm_campaign=rss&utm_content=article_detail&error=cookies_not_supported&code=1b320d0b-ddd1-4a6c-a572-c65ebe30c6d1",
+   "lines": [
+    {
+     "say": "東南大学などは、原子数層ほどの二次元半導体を傷つけにくく移す、ロボットによる全乾式の転写装置を開発しました。",
+     "show": "ロボットによる2次元半導体の全乾式転写"
+    },
+    {
+     "say": "二インチのウェハーで、二硫化モリブデンの素子七百二十個を作り、九十五パーセントを超える歩留まりを示しました。",
+     "show": "MoS2素子720個、歩留まり95%超"
+    }
+   ],
+   "link": {
+    "url": "https://www.nature.com/articles/s41928-026-01747-5?utm_source=csbuddy.dev&utm_medium=referral&utm_campaign=rss&utm_content=article_detail&error=cookies_not_supported&code=1b320d0b-ddd1-4a6c-a572-c65ebe30c6d1",
+    "title": "An automated robotic platform for wafer-scale two-dimensional material integration",
+    "site": "Nature Electronics",
+    "description": "ロボット転写で2次元半導体をウェハー規模で集積した。"
+   }
+  },
+  {
+   "label": "銅の経路で熱だけを止め電気は通す",
+   "points": [
+    "熱伝導は空気並み",
+    "電気伝導は銅並み",
+    "構造で熱と電気を分離"
+   ],
+   "details": [
+    "太原理工大学がNPG Asia Materialsに発表した。",
+    "銅の橋に熱メタサーフェスを組み込んだ。",
+    "小型電子機器への応用が期待される。"
+   ],
+   "url": "https://www.nature.com/articles/s41427-026-00688-x",
+   "lines": [
+    {
+     "say": "太原理工大学のチームは、銅の橋に熱の流れを打ち消す仕組みを組み込み、電気は通しながら熱だけを止める経路を作りました。",
+     "show": "銅の経路で電気は通し熱だけを遮る"
+    },
+    {
+     "say": "室温で熱の伝わりやすさは空気並みに下がり、電気の伝わりやすさは銅に近い水準を保ったと報告されています。",
+     "show": "熱伝導は空気並み、電気伝導は銅並み"
+    }
+   ],
+   "link": {
+    "url": "https://www.nature.com/articles/s41427-026-00688-x",
+    "title": "Pathway decoupling of heat and electricity by a thermal invisible gateway",
+    "site": "NPG Asia Materials",
+    "description": "空気並みの断熱と銅並みの電気伝導を両立させた。"
+   }
+  },
+  {
+   "label": "ウェッブ望遠鏡、宇宙最初の星々の証拠",
+   "points": [
+    "約4億4000万年後の銀河Hebe",
+    "水素とヘリウム主体の星",
+    "太陽質量の100倍超の可能性"
+   ],
+   "details": [
+    "ウェッブ望遠鏡の観測を3本の論文が報告した。",
+    "2つの星団の半分以上が最初の星の可能性がある。",
+    "金属元素の痕跡は見られなかった。"
+   ],
+   "url": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/",
+   "lines": [
+    {
+     "say": "ウェッブ望遠鏡は、ビッグバンからおよそ四億四千万年後の銀河ヘーベーに、宇宙最初の星々の強い証拠を見つけました。",
+     "show": "銀河Hebeに最初の星々の証拠"
+    },
+    {
+     "say": "水素とヘリウムが主体で、平均すると太陽の百倍を超える重さの星が、集団で生まれていた可能性が示されています。",
+     "show": "太陽の100倍超の星が集団で誕生か"
+    }
+   ],
+   "link": {
+    "url": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/",
+    "title": "Evidence Stacks Up: NASA Webb Details Some of First Stars to Form",
+    "site": "NASA Science",
+    "description": "銀河Hebeに最初の星々の証拠を見つけた。"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "はくまくの中で分極が揺れる仕組みが千倍の応答を生むのは、材料の測り方と作り方を考え直すきっかけになりそうです。",
+   "show": "薄膜内の分極の揺れが1000倍応答を生む点に注目。"
+  },
+  {
+   "say": "以上、ラディでした。よい土曜日をお過ごしください。また明日お会いしましょう。",
+   "show": "以上、ラディでした。よい土曜日を。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "date": "2026-12-19",
+ "lang": "ja",
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 7.473,
+   "show": "12月19日（土）のサイエンスニュースです。",
+   "part": 0
+  },
+  {
+   "start": 7.723,
+   "end": 15.56,
+   "show": "薄膜から宇宙最初の星まで4本を紹介します。",
+   "part": 0
+  },
+  {
+   "start": 16.61,
+   "end": 27.152,
+   "show": "ニオブ酸カリウム薄膜で電気光学効果を強化",
+   "part": 1
+  },
+  {
+   "start": 27.402,
+   "end": 36.701,
+   "show": "低温で従来結晶の約1000倍",
+   "part": 1
+  },
+  {
+   "start": 37.751,
+   "end": 47.028,
+   "show": "ロボットによる2次元半導体の全乾式転写",
+   "part": 2
+  },
+  {
+   "start": 47.278,
+   "end": 55.08,
+   "show": "MoS2素子720個、歩留まり95%超",
+   "part": 2
+  },
+  {
+   "start": 56.13,
+   "end": 65.452,
+   "show": "銅の経路で電気は通し熱だけを遮る",
+   "part": 3
+  },
+  {
+   "start": 65.702,
+   "end": 73.516,
+   "show": "熱伝導は空気並み、電気伝導は銅並み",
+   "part": 3
+  },
+  {
+   "start": 74.566,
+   "end": 83.482,
+   "show": "銀河Hebeに最初の星々の証拠",
+   "part": 4
+  },
+  {
+   "start": 83.732,
+   "end": 92.208,
+   "show": "太陽の100倍超の星が集団で誕生か",
+   "part": 4
+  },
+  {
+   "start": 93.258,
+   "end": 102.012,
+   "show": "薄膜内の分極の揺れが1000倍応答を生む点に注目。",
+   "part": 5
+  },
+  {
+   "start": 102.262,
+   "end": 107.486,
+   "show": "以上、ラディでした。よい土曜日を。",
+   "part": 5
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 15.56
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 16.61,
+   "end": 36.701
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 37.751,
+   "end": 55.08
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 56.13,
+   "end": 73.516
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 74.566,
+   "end": 92.208
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 93.258,
+   "end": 107.486
+  }
+ ],
+ "seconds": 108.99,
+ "made_at": "2026-12-19T05:32:32"
+}
