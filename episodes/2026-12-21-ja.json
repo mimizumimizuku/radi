@@ -1,0 +1,262 @@
+{
+ "title": "層状半導体の記録的応答と、空気から作るプラスチック",
+ "opening": [
+  {
+   "say": "おはようございます、ラディです。二千二十六年十二月二十一日、月曜日の朝のサイエンスニュースをお届けします。",
+   "show": "おはようございます、ラディです。2026年12月21日（月）"
+  },
+  {
+   "say": "今日は層状半導体、空気から作るプラスチック、永遠の化学物質、そして土星の衛星タイタンへの探査機の話題です。",
+   "show": "今日は半導体・材料・環境・宇宙の4本です"
+  }
+ ],
+ "news": [
+  {
+   "label": "2テスラで励起子エネルギーが記録的にずれる層状半導体CrSBr",
+   "points": [
+    "CrSBrは原子層を重ねた磁性半導体",
+    "約2 Tで遷移が100 meV超／約85 meV移動",
+    "従来材料より約1桁強い磁気光学応答"
+   ],
+   "details": [
+    "ワルシャワ大学などのチームがNature Communicationsに発表しました。",
+    "132 K以下で隣り合う層の磁化が逆向きになる反強磁性秩序を示します。",
+    "高感度な局所磁場センサーへの応用が期待されます。"
+   ],
+   "url": "https://phys.org/news/2026-12-tesla-field-shifts-exciton-energies.html",
+   "lines": [
+    {
+     "say": "まず、原子の薄さの層を重ねた磁性半導体、クロム硫化臭化物で、磁場による光の応答が記録的に大きいことが分かりました。",
+     "show": "層状磁性半導体CrSBrで記録的な磁気光学応答"
+    },
+    {
+     "say": "約二テスラの磁場で、二つの光学遷移が百ミリエレクトロンボルトを超えて、また約八十五ミリエレクトロンボルト逆向きにずれました。",
+     "show": "約2 Tで100 meV超と約85 meVのシフト"
+    }
+   ],
+   "link": {
+    "url": "https://phys.org/news/2026-12-tesla-field-shifts-exciton-energies.html",
+    "title": "Two-tesla field shifts exciton energies by a record amount in a layered semiconductor",
+    "site": "Phys.org",
+    "description": "層状磁性半導体CrSBrで、約2テスラの磁場により励起子のエネルギーが従来材料より約1桁大きくずれることを報告した記事。"
+   }
+  },
+  {
+   "label": "空気中のCO₂から室温で作る、衝撃で硬くなるプラスチック",
+   "points": [
+    "理研・相田卓三チーム、Scienceに発表",
+    "空気中0.045%のCO₂でも数時間で生成",
+    "140℃まで安定、リサイクルでCO₂は炭酸カルシウムに"
+   ],
+   "details": [
+    "アミンとグアニジンの混合液がCO₂を取り込み、塩橋でつながる超分子プラスチックになります。",
+    "衝撃硬化型は市販材料と比べて、ゆっくり押したときの硬さも硬化の度合いも約6倍でした。"
+   ],
+   "url": "https://phys.org/news/2026-12-scientists-thin-air-plastic-stiffens.html",
+   "lines": [
+    {
+     "say": "理研のチームが、空気中の薄い二酸化炭素から、室温でプラスチックを作ることに成功しました。",
+     "show": "理研、空気中のCO₂から室温でプラスチック"
+    },
+    {
+     "say": "普段は柔らかく衝撃で急に硬くなるタイプもあり、リサイクルしても二酸化炭素は炭酸カルシウムに閉じ込められます。",
+     "show": "衝撃で硬化／リサイクルでもCO₂を保持"
+    }
+   ],
+   "link": {
+    "url": "https://phys.org/news/2026-12-scientists-thin-air-plastic-stiffens.html",
+    "title": "Scientists turn CO₂ from thin air into plastic—and it stiffens on impact",
+    "site": "Phys.org",
+    "description": "理研の相田卓三チームがScienceに発表した、空気中のCO₂から室温で作る超分子プラスチックの研究を紹介する記事。"
+   }
+  },
+  {
+   "label": "「永遠の化学物質」PFASが熱で分解する途中の姿を捉えた",
+   "points": [
+    "NJITとミズーリ大学、Nature Communications",
+    "炎のそばの高分解能質量分析で短命な中間体を検出",
+    "炭素鎖が短くなる経路などを裏付け"
+   ],
+   "details": [
+    "PFASは撥水・防汚などに使われ、強い結合のため環境に残り続けます。",
+    "分解の途中が分かれば、より低い温度で有害な副生成物を抑える処理につながる可能性があります。",
+    "ただしフッ素が最終的にどこへ行くかの追跡は今後の課題です。"
+   ],
+   "url": "https://phys.org/news/2026-12-uncovers-hidden-chemicals.html",
+   "lines": [
+    {
+     "say": "撥水加工などに使われ、環境に残り続ける永遠の化学物質、ピーエフエーエスが、熱で壊れる途中の姿が捉えられました。",
+     "show": "PFASの熱分解、短命な中間体を検出"
+    },
+    {
+     "say": "炎のすぐそばで質量分析を行い、一瞬で消える中間体を見つけて、分解の道筋を裏付けました。",
+     "show": "高分解能質量分析で分解経路を裏付け"
+    }
+   ],
+   "link": {
+    "url": "https://phys.org/news/2026-12-uncovers-hidden-chemicals.html",
+    "title": "New research uncovers hidden steps in breaking down 'forever chemicals'",
+    "site": "Phys.org",
+    "description": "NJITとミズーリ大学が、PFASの熱分解で一瞬だけ存在する中間体を検出し、分解メカニズムを明らかにした研究の記事。"
+   }
+  },
+  {
+   "label": "タイタン探査機ドラゴンフライに、地面の元素を読む装置を搭載",
+   "points": [
+    "NASA、DraGNSを11月下旬に組み込み",
+    "ガンマ線と中性子で表面の元素組成を測定",
+    "2028年7月打ち上げ、2034年末にタイタン到着予定"
+   ],
+   "details": [
+    "ガンマ線分光計は着陸脚に、中性子分光計は機体内に搭載されます。",
+    "タイタンの厚い大気が宇宙線を遮るため、自前の中性子源FIREを2027年春に搭載予定です。",
+    "表面の有機物や地下の水氷層の深さなどを調べます。"
+   ],
+   "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+   "lines": [
+    {
+     "say": "最後は宇宙です。土星の衛星タイタンを飛ぶ探査機ドラゴンフライに、地面の元素を読む装置が組み込まれました。",
+     "show": "ドラゴンフライに元素分析装置DraGNSを搭載"
+    },
+    {
+     "say": "ガンマ線と中性子で着陸地点ごとの組成を調べ、二千二十八年の打ち上げを目指して準備が進んでいます。",
+     "show": "2028年打ち上げ、2034年末タイタン到着予定"
+    }
+   ],
+   "link": {
+    "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+    "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+    "site": "NASA Science",
+    "description": "タイタン探査機ドラゴンフライに、ガンマ線・中性子分光計DraGNSが組み込まれたことを伝えるNASAの記事。"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "層を重ねた半導体で、磁場が光のエネルギーをここまで動かすのは驚きです。層状材料ならではの応答ですね。",
+   "show": "層状半導体の大きな応答に注目"
+  },
+  {
+   "say": "以上、月曜日のラディでした。今日も良い一日をお過ごしください。",
+   "show": "以上、ラディでした。良い一日を"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "date": "2026-12-21",
+ "lang": "ja",
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 9.017,
+   "show": "おはようございます、ラディです。2026年12月21日（月）",
+   "part": 0
+  },
+  {
+   "start": 9.267,
+   "end": 17.893,
+   "show": "今日は半導体・材料・環境・宇宙の4本です",
+   "part": 0
+  },
+  {
+   "start": 18.943,
+   "end": 28.765,
+   "show": "層状磁性半導体CrSBrで記録的な磁気光学応答",
+   "part": 1
+  },
+  {
+   "start": 29.015,
+   "end": 38.524,
+   "show": "約2 Tで100 meV超と約85 meVのシフト",
+   "part": 1
+  },
+  {
+   "start": 39.574,
+   "end": 46.528,
+   "show": "理研、空気中のCO₂から室温でプラスチック",
+   "part": 2
+  },
+  {
+   "start": 46.778,
+   "end": 54.569,
+   "show": "衝撃で硬化／リサイクルでもCO₂を保持",
+   "part": 2
+  },
+  {
+   "start": 55.619,
+   "end": 65.197,
+   "show": "PFASの熱分解、短命な中間体を検出",
+   "part": 3
+  },
+  {
+   "start": 65.447,
+   "end": 73.33,
+   "show": "高分解能質量分析で分解経路を裏付け",
+   "part": 3
+  },
+  {
+   "start": 74.38,
+   "end": 82.159,
+   "show": "ドラゴンフライに元素分析装置DraGNSを搭載",
+   "part": 4
+  },
+  {
+   "start": 82.409,
+   "end": 90.048,
+   "show": "2028年打ち上げ、2034年末タイタン到着予定",
+   "part": 4
+  },
+  {
+   "start": 91.098,
+   "end": 99.318,
+   "show": "層状半導体の大きな応答に注目",
+   "part": 5
+  },
+  {
+   "start": 99.568,
+   "end": 104.212,
+   "show": "以上、ラディでした。良い一日を",
+   "part": 5
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 17.893
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 18.943,
+   "end": 38.524
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 39.574,
+   "end": 54.569
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 55.619,
+   "end": 73.33
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 74.38,
+   "end": 90.048
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 91.098,
+   "end": 104.212
+  }
+ ],
+ "seconds": 105.71,
+ "made_at": "2026-12-21T05:32:36"
+}
