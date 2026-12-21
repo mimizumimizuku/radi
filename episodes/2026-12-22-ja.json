@@ -1,0 +1,263 @@
+{
+ "title": "光で変わる半導体と、AIが探す新材料",
+ "opening": [
+  {
+   "say": "おはようございます、ラディです。十二月二十二日、火曜日の朝のサイエンスニュースをお届けします。",
+   "show": "おはようございます、ラディです。12月22日（火）の朝のサイエンスニュースです。"
+  },
+  {
+   "say": "今日は光で半導体の変形を操る研究をはじめ、材料とセンサーの話題を四本お伝えします。",
+   "show": "今日は半導体・薄膜・量子材料・視覚センサーの4本です。"
+  }
+ ],
+ "news": [
+  {
+   "label": "光で半導体の変形モードを切り替え",
+   "points": [
+    "ZnO結晶に405nm光で降伏強度が最大2.2倍",
+    "光が転位の動きを選択的に止める",
+    "滑り始める結晶面まで切り替え可能"
+   ],
+   "details": [
+    "大阪大学・名古屋大学・清華大学の研究で、Advanced Materialsに発表された。",
+    "暗所では底面、光照射下では柱面から塑性変形が始まることを確認した。",
+    "加工時の割れ低減や、使用時の変形抑制への応用が期待される。"
+   ],
+   "url": "https://phys.org/news/2026-12-semiconductors-deform.html",
+   "lines": [
+    {
+     "say": "大阪大学などの研究で、酸化亜鉛の結晶に四百五ナノメートルの光を当てると、変形しにくさが最大で二点二倍になりました。",
+     "show": "大阪大学など：ZnO結晶に405nm光で降伏強度が最大2.2倍に。"
+    },
+    {
+     "say": "光が転位の動きを選んで止めるため、どの結晶面から滑り始めるかまで切り替えられ、半導体の強さを光で設計できる可能性が開けます。",
+     "show": "光が転位を選択的に止め、滑り始める結晶面まで切り替え可能に。"
+    }
+   ],
+   "link": {
+    "url": "https://phys.org/news/2026-12-semiconductors-deform.html",
+    "title": "Light offers a new way to control how semiconductors deform",
+    "site": "Phys.org",
+    "description": "大阪大学などの研究で、光がZnO半導体結晶の強度と変形モードを制御できることが示された。"
+   }
+  },
+  {
+   "label": "層状誘電体薄膜で蓄電性能を両立",
+   "points": [
+    "BaBi4Ti4O15薄膜を層状設計",
+    "エネルギー密度181.3 J/cm³",
+    "効率91.2%を達成"
+   ],
+   "details": [
+    "中国科学院合肥物質科学研究院のチームがNature Energyに発表した。",
+    "絶縁層でキャリア輸送を抑え、積層欠陥と多元素ドープで分極を高めた。",
+    "173〜573Kの広い温度範囲でも安定性が確認された。"
+   ],
+   "url": "https://techxplore.com/news/2026-12-layered-energy-storage-dielectric-materials.html",
+   "lines": [
+    {
+     "say": "中国の研究チームは、層状の誘電体はくまくを設計し、蓄えられるエネルギーの密度と効率を同時に高めることに成功しました。",
+     "show": "層状誘電体薄膜で、エネルギー密度と効率を同時に向上。"
+    },
+    {
+     "say": "回収できる密度は一立方センチメートルあたり百八十一点三ジュール、効率は九十一点二パーセントで、高性能コンデンサへの応用が期待されます。",
+     "show": "密度181.3 J/cm³、効率91.2%。高性能コンデンサへの応用に期待。"
+    }
+   ],
+   "link": {
+    "url": "https://techxplore.com/news/2026-12-layered-energy-storage-dielectric-materials.html",
+    "title": "Layered design enhances energy storage performance of dielectric materials",
+    "site": "Tech Xplore",
+    "description": "層状誘電体薄膜の結晶配向を工夫し、高エネルギー密度と高効率を両立した研究。"
+   }
+  },
+  {
+   "label": "2つのAI連携で量子材料候補8つ",
+   "points": [
+    "生成AIが51,200構造を提案",
+    "判別AIと物理計算で絞り込み",
+    "アルターマグネット候補8つを発見"
+   ],
+   "details": [
+    "KAISTの研究で、Advanced Materialsに発表された。",
+    "候補のうち4つはスピン分裂性能で比較対象の上位10%に入った。",
+    "高密度メモリや低消費電力の情報処理デバイスへの応用が期待される。"
+   ],
+   "url": "https://phys.org/news/2026-12-ai-generation-quantum-materials-screens.html",
+   "lines": [
+    {
+     "say": "韓国のカイストでは、結晶を作るエーアイと候補を選ぶエーアイを組み合わせ、量子材料の候補を八つ見つけました。",
+     "show": "KAIST：2つのAIを連携させ、量子材料候補を8つ発見。"
+    },
+    {
+     "say": "五万千二百の構造から絞り込み、物理計算で確かめた結果、四つはスピン分裂の性能で上位一割に入る水準でした。",
+     "show": "51,200構造から絞り込み、4つはスピン分裂で上位10%水準。"
+    }
+   ],
+   "link": {
+    "url": "https://phys.org/news/2026-12-ai-generation-quantum-materials-screens.html",
+    "title": "One AI dreams up next-generation quantum materials, while another screens them",
+    "site": "Phys.org",
+    "description": "生成AIと判別AIを連携させ、物理計算で検証してアルターマグネット候補8つを同定した。"
+   }
+  },
+  {
+   "label": "見る・処理するを一体にした視覚センサー",
+   "points": [
+    "極薄半導体で光検出と画像処理を両立",
+    "応答は1マイクロ秒未満",
+    "動き検出で画像データを半減"
+   ],
+   "details": [
+    "成均館大学などのチームがAdvanced Scienceに発表した。",
+    "ゲート電圧で光電流の向きを切り替え、画像強調や輪郭検出を素子内で行う。",
+    "自動運転やロボット向けの省電力AIカメラへの応用が期待される。"
+   ],
+   "url": "https://techxplore.com/news/2026-12-generation-ai-vision-sensor-human.html",
+   "lines": [
+    {
+     "say": "極薄の半導体を使った視覚センサーは、光を感じるだけでなく、画像の強調や輪郭の検出まで素子の中で行えます。",
+     "show": "極薄半導体の視覚センサーが、検出と画像処理を素子内で両立。"
+    },
+    {
+     "say": "応答は一マイクロ秒未満で、動きの検出では後段へ送る画像データを半分に減らし、省電力なエーアイカメラにつながります。",
+     "show": "応答1マイクロ秒未満、動き検出で画像データを半減。"
+    }
+   ],
+   "link": {
+    "url": "https://techxplore.com/news/2026-12-generation-ai-vision-sensor-human.html",
+    "title": "Next-generation AI vision sensor sees and processes information like the human eye",
+    "site": "Tech Xplore",
+    "description": "光検出と視覚情報処理を一体化した次世代AI視覚センサーの開発報告。"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "光で変形の始まり方まで選べるのは、材料を測る条件そのものを見直すきっかけになりそうです。",
+   "show": "光で変形モードを選べる点が、測定条件の見直しにもつながりそうです。"
+  },
+  {
+   "say": "それでは今日も良い一日を。ラディでした。",
+   "show": "それでは今日も良い一日を。ラディでした。"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "date": "2026-12-22",
+ "lang": "ja",
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 7.566,
+   "show": "おはようございます、ラディです。12月22日（火）の朝のサイエンスニュースです。",
+   "part": 0
+  },
+  {
+   "start": 7.816,
+   "end": 14.782,
+   "show": "今日は半導体・薄膜・量子材料・視覚センサーの4本です。",
+   "part": 0
+  },
+  {
+   "start": 15.832,
+   "end": 25.236,
+   "show": "大阪大学など：ZnO結晶に405nm光で降伏強度が最大2.2倍に。",
+   "part": 1
+  },
+  {
+   "start": 25.486,
+   "end": 35.575,
+   "show": "光が転位を選択的に止め、滑り始める結晶面まで切り替え可能に。",
+   "part": 1
+  },
+  {
+   "start": 36.625,
+   "end": 46.459,
+   "show": "層状誘電体薄膜で、エネルギー密度と効率を同時に向上。",
+   "part": 2
+  },
+  {
+   "start": 46.709,
+   "end": 57.436,
+   "show": "密度181.3 J/cm³、効率91.2%。高性能コンデンサへの応用に期待。",
+   "part": 2
+  },
+  {
+   "start": 58.486,
+   "end": 66.764,
+   "show": "KAIST：2つのAIを連携させ、量子材料候補を8つ発見。",
+   "part": 3
+  },
+  {
+   "start": 67.014,
+   "end": 76.476,
+   "show": "51,200構造から絞り込み、4つはスピン分裂で上位10%水準。",
+   "part": 3
+  },
+  {
+   "start": 77.526,
+   "end": 86.571,
+   "show": "極薄半導体の視覚センサーが、検出と画像処理を素子内で両立。",
+   "part": 4
+  },
+  {
+   "start": 86.821,
+   "end": 95.888,
+   "show": "応答1マイクロ秒未満、動き検出で画像データを半減。",
+   "part": 4
+  },
+  {
+   "start": 96.938,
+   "end": 103.846,
+   "show": "光で変形モードを選べる点が、測定条件の見直しにもつながりそうです。",
+   "part": 5
+  },
+  {
+   "start": 104.096,
+   "end": 106.801,
+   "show": "それでは今日も良い一日を。ラディでした。",
+   "part": 5
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 14.782
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 15.832,
+   "end": 35.575
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 36.625,
+   "end": 57.436
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 58.486,
+   "end": 76.476
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 77.526,
+   "end": 95.888
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 96.938,
+   "end": 106.801
+  }
+ ],
+ "seconds": 108.3,
+ "made_at": "2026-12-22T05:31:33"
+}
