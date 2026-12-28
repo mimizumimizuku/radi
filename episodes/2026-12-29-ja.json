@@ -1,0 +1,263 @@
+{
+ "title": "モアレの磁気逆転、スピン予測、ニッケルの結晶と星の炭素分子",
+ "opening": [
+  {
+   "say": "おはようございます、ラディです。二千二十六年十二月二十九日、火曜日の朝のサイエンスニュースをお届けします。",
+   "show": "おはようございます、ラディです。2026年12月29日（火）"
+  },
+  {
+   "say": "今日は、原子層のはくまくや磁性材料、燃料電池につながる結晶、そして星のまわりの炭素分子の話題です。",
+   "show": "原子層薄膜・磁性材料・結晶・星の炭素分子"
+  }
+ ],
+ "news": [
+  {
+   "label": "モアレ材料、磁気応答が理論と逆向きに",
+   "points": [
+    "原子層を少しずらして重ねたモアレ材料",
+    "弱い磁場で磁気応答の向きが逆転",
+    "電子同士の相互作用が鍵"
+   ],
+   "details": [
+    "香港城市大学のチームが、ねじれた二テルル化モリブデンのチェルン絶縁体モデルで示した。",
+    "単一粒子モデルでは磁化は合っても、磁場への応答である磁化率の符号が逆になり得る。",
+    "成果はPhysical Review Lettersに掲載された。"
+   ],
+   "url": "https://phys.org/news/2026-12-physicists-reveal-electron-interactions-reverse.html",
+   "lines": [
+    {
+     "say": "原子層のはくまくを少しずらして重ねたモアレ材料では、弱い磁場をかけると、従来の単純な理論とは逆向きの磁気応答が起こり得ることが分かりました。",
+     "show": "モアレ材料：弱い磁場で磁気応答が逆向きに"
+    },
+    {
+     "say": "電子同士が集団で並び替わることで応答の符号が反転するため、ナノスケールの磁気イメージングの解釈を見直す手がかりになります。",
+     "show": "電子の集団的な並び替えが符号を反転させる"
+    }
+   ],
+   "link": {
+    "url": "https://phys.org/news/2026-12-physicists-reveal-electron-interactions-reverse.html",
+    "title": "Physicists reveal how collective electron interactions can reverse magnetic responses in quantum materials",
+    "site": "Phys.org",
+    "description": "モアレ量子材料で電子間相互作用が軌道磁化率の符号を反転させ得ることを示した香港城市大学の研究。"
+   }
+  },
+  {
+   "label": "スピントロニクス材料の磁気構造を約8割予測",
+   "points": [
+    "東京都立大学などが新手法を提案",
+    "283材料で約80%が実験と一致",
+    "反強磁性スピントロニクス探索を加速"
+   ],
+   "details": [
+    "スピン空間群を使い、スピン配置の対称性とスピン軌道相互作用による向きを二段階で決める。",
+    "二段階目の寄与は小さいことも確認され、効率的な探索に向く。",
+    "成果はPhysical Review Xに掲載された。"
+   ],
+   "url": "https://phys.org/news/2026-12-scientists-magnetic-materials-spintronics.html",
+   "lines": [
+    {
+     "say": "東京都立大学などのチームは、磁性材料の中で電子のスピンがどちらを向くかを、計算で効率よく予測する二段階の手法を提案しました。",
+     "show": "磁性材料のスピンの向きを計算で予測"
+    },
+    {
+     "say": "二百八十三の材料で試すと、約八割で実験で知られた磁気構造と一致し、反強磁性スピントロニクスの材料探しを速めそうです。",
+     "show": "283材料の約80%で実験と一致"
+    }
+   ],
+   "link": {
+    "url": "https://phys.org/news/2026-12-scientists-magnetic-materials-spintronics.html",
+    "title": "Scientists predict magnetic structure of materials for spintronics",
+    "site": "Phys.org",
+    "description": "スピン空間群を用いた二段階手法で磁気構造を約80%予測できた東京都立大学などの研究。"
+   }
+  },
+  {
+   "label": "不可能とされたニッケルだけのプルシアンブルー類似体",
+   "points": [
+    "九州大学が初めて合成に成功",
+    "85℃・湿度95%でプロトン伝導が最高値",
+    "燃料電池の固体電解質に期待"
+   ],
+   "details": [
+    "金属サイトのすべてがニッケルの三次元骨格を、100℃の高温合成で作った。",
+    "シアン化物架橋の約29%が欠けた欠陥構造が、プロトンの移動を助ける。",
+    "ナトリウムを含む試料のプロトン伝導度は1.90×10⁻² S/cmで、プルシアンブルー類似体として最高だった。"
+   ],
+   "url": "https://phys.org/news/2026-12-scientists-nickel-based-prussian-blue.html",
+   "lines": [
+    {
+     "say": "九州大学のチームは、百年以上作れないとされてきた、金属の場所がすべてニッケルのプルシアンブルー類似体を初めて合成しました。",
+     "show": "ニッケルだけのプルシアンブルー類似体を初合成"
+    },
+    {
+     "say": "結晶の欠けた部分が水素イオンの通り道になり、燃料電池の固体電解質につながる高いプロトン伝導を示しました。",
+     "show": "欠陥が通り道となり高いプロトン伝導"
+    }
+   ],
+   "link": {
+    "url": "https://phys.org/news/2026-12-scientists-nickel-based-prussian-blue.html",
+    "title": "Scientists build a nickel-based Prussian blue analog once thought impossible",
+    "site": "Phys.org",
+    "description": "全金属サイトがニッケルのプルシアンブルー類似体を合成し、最高水準のプロトン伝導を示した九州大学の研究。"
+   }
+  },
+  {
+   "label": "ウェッブ望遠鏡、星雲で炭素分子を赤外線初検出か",
+   "points": [
+    "惑星状星雲NGC 7027を観測",
+    "シアノ置換PAHの赤外線検出の可能性",
+    "星のライフサイクルでの分子進化に手がかり"
+   ],
+   "details": [
+    "CN-PAHはこれまで冷たい分子雲で電波により見つかっていた。",
+    "実験室の赤外分光と量子化学計算で指紋を確かめ、JWST観測と比較した。",
+    "成果はNature CommunicationsとAstronomy & Astrophysics Lettersに掲載された。"
+   ],
+   "url": "https://phys.org/news/2026-12-infrared-class-carbon-based-molecules.html",
+   "lines": [
+    {
+     "say": "ジェイムズ・ウェッブ宇宙望遠鏡の観測で、惑星状星雲の中に、炭素の環を持つ複雑な分子が存在する証拠が赤外線で初めて捉えられました。",
+     "show": "JWST：星雲で炭素分子を赤外線で検出か"
+    },
+    {
+     "say": "これまで冷たい分子雲でしか見つかっていなかった分子が、星の終末の暖かい環境にも残る可能性を示しています。",
+     "show": "冷たい分子雲以外でも存在する可能性"
+    }
+   ],
+   "link": {
+    "url": "https://phys.org/news/2026-12-infrared-class-carbon-based-molecules.html",
+    "title": "First infrared detection of class of carbon-based molecules offers new insights into the life cycle of stars",
+    "site": "Phys.org",
+    "description": "JWST観測により惑星状星雲NGC 7027でCN-PAHの赤外線検出の可能性を示した研究。"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "薄い層を重ねた材料では、電子同士の関係まで含めて測らないと、応答の向きすら読み違えるのですね。",
+   "show": "電子同士の相互作用まで含めた測定が大事"
+  },
+  {
+   "say": "以上、ラディでした。今日もよい一日をお過ごしください。",
+   "show": "以上、ラディでした。よい一日を"
+  }
+ ],
+ "highlight": 0,
+ "format": "monoradio/news-1",
+ "date": "2026-12-29",
+ "lang": "ja",
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 8.797,
+   "show": "おはようございます、ラディです。2026年12月29日（火）",
+   "part": 0
+  },
+  {
+   "start": 9.047,
+   "end": 17.185,
+   "show": "原子層薄膜・磁性材料・結晶・星の炭素分子",
+   "part": 0
+  },
+  {
+   "start": 18.235,
+   "end": 28.905,
+   "show": "モアレ材料：弱い磁場で磁気応答が逆向きに",
+   "part": 1
+  },
+  {
+   "start": 29.155,
+   "end": 38.06,
+   "show": "電子の集団的な並び替えが符号を反転させる",
+   "part": 1
+  },
+  {
+   "start": 39.11,
+   "end": 49.384,
+   "show": "磁性材料のスピンの向きを計算で予測",
+   "part": 2
+  },
+  {
+   "start": 49.634,
+   "end": 60.06,
+   "show": "283材料の約80%で実験と一致",
+   "part": 2
+  },
+  {
+   "start": 61.11,
+   "end": 70.549,
+   "show": "ニッケルだけのプルシアンブルー類似体を初合成",
+   "part": 3
+  },
+  {
+   "start": 70.799,
+   "end": 79.182,
+   "show": "欠陥が通り道となり高いプロトン伝導",
+   "part": 3
+  },
+  {
+   "start": 80.232,
+   "end": 91.47,
+   "show": "JWST：星雲で炭素分子を赤外線で検出か",
+   "part": 4
+  },
+  {
+   "start": 91.72,
+   "end": 99.835,
+   "show": "冷たい分子雲以外でも存在する可能性",
+   "part": 4
+  },
+  {
+   "start": 100.885,
+   "end": 108.629,
+   "show": "電子同士の相互作用まで含めた測定が大事",
+   "part": 5
+  },
+  {
+   "start": 108.879,
+   "end": 112.757,
+   "show": "以上、ラディでした。よい一日を",
+   "part": 5
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 17.185
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 18.235,
+   "end": 38.06
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 39.11,
+   "end": 60.06
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 61.11,
+   "end": 79.182
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 80.232,
+   "end": 99.835
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 100.885,
+   "end": 112.757
+  }
+ ],
+ "seconds": 114.26,
+ "made_at": "2026-12-29T05:33:47"
+}
