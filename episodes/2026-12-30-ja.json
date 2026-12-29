@@ -1,0 +1,259 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-30",
+ "lang": "ja",
+ "highlight": 0,
+ "title": "伸びる金電極と強磁場に耐える超伝導体",
+ "opening": [
+  {
+   "say": "おはようございます、ラディです。十二月三十日、水曜日のサイエンスニュースをお届けします。",
+   "show": "おはようございます、ラディです。12月30日（水）のニュースです。"
+  },
+  {
+   "say": "伸びる電極から火星探査まで、材料と宇宙の話題を四本紹介します。",
+   "show": "材料と宇宙の話題を4本紹介します。"
+  }
+ ],
+ "news": [
+  {
+   "label": "3倍伸びても抵抗がほぼ変わらない金電極",
+   "points": [
+    "真空で金属を直接蒸着できるゲル",
+    "金の微細なしわが伸びを吸収",
+    "3倍伸びても抵抗はほぼ不変"
+   ],
+   "details": [
+    "KAISTなどの成果でNature Materialsに掲載された。",
+    "心電図や筋電図の記録も実証された。"
+   ],
+   "url": "https://techxplore.com/news/2026-12-gold-electrodes-triple-length-resistance.html",
+   "lines": [
+    {
+     "say": "韓国の研究チームが、真空の中で金属をはくまく状に蒸着できる、柔らかく伸びるゲルを開発しました。",
+     "show": "真空で金属薄膜を蒸着できる伸びるゲルを開発"
+    },
+    {
+     "say": "その上に作った金電極は、三倍に伸ばしても電気抵抗がほぼ変わらず、生体信号の測定にも使えました。",
+     "show": "金電極は3倍伸びても抵抗がほぼ不変"
+    }
+   ],
+   "link": {
+    "url": "https://techxplore.com/news/2026-12-gold-electrodes-triple-length-resistance.html",
+    "title": "Gold electrodes stretch to triple their original length with barely any change in resistance",
+    "site": "Tech Xplore",
+    "description": "3倍に伸びても抵抗をほぼ保つ金電極の研究紹介。"
+   }
+  },
+  {
+   "label": "層状超伝導体が40テスラ超でも超伝導を維持",
+   "points": [
+    "Ba6Ta11S28の層状超格子",
+    "上部臨界磁場は40 T超",
+    "パウリ限界の8倍超"
+   ],
+   "details": [
+    "北京大学などの成果でPhysical Review Lettersに掲載された。",
+    "有限運動量の電子対状態が関わるとみられる。"
+   ],
+   "url": "https://phys.org/news/2026-12-layered-superconductor-extreme-magnetic-fields.html",
+   "lines": [
+    {
+     "say": "層状の超伝導体が、層に平行な四十テスラを超える強い磁場の中でも、超伝導を保つことが分かりました。",
+     "show": "層状超伝導体が40 T超でも超伝導を維持"
+    },
+    {
+     "say": "これは従来の目安であるパウリ限界の八倍を超え、電子対の特殊な状態が関わっているとみられます。",
+     "show": "パウリ限界の8倍超"
+    }
+   ],
+   "link": {
+    "url": "https://phys.org/news/2026-12-layered-superconductor-extreme-magnetic-fields.html",
+    "title": "Layered superconductor withstands extreme magnetic fields",
+    "site": "Phys.org",
+    "description": "40 T超でも超伝導を保つ層状材料の記事。"
+   }
+  },
+  {
+   "label": "液晶の欠陥を書き換えて情報を蓄える仕組み",
+   "points": [
+    "液晶の欠陥を規則配列",
+    "レーザーで線を再配線",
+    "100か所で約4.6兆通り"
+   ],
+   "details": [
+    "広島大学を含む国際チームの成果でNature Materialsに掲載された。",
+    "まだ実験プラットフォームの段階である。"
+   ],
+   "url": "https://techxplore.com/news/2026-12-rewritable-defects-unconventional-storage-liquid.html",
+   "lines": [
+    {
+     "say": "液晶の中で分子の並びが乱れる欠陥を、あえて規則正しく並べ、線のつながり方で情報を表す仕組みが示されました。",
+     "show": "液晶の欠陥のつながり方で情報を表す仕組み"
+    },
+    {
+     "say": "百か所の配列では約四点六兆通りの配置が可能で、レーザーで数秒のうちに書き換えもできます。",
+     "show": "100か所で約4.6兆通り、数秒で書き換え可能"
+    }
+   ],
+   "link": {
+    "url": "https://techxplore.com/news/2026-12-rewritable-defects-unconventional-storage-liquid.html",
+    "title": "Rewritable defects point to unconventional information storage in liquid crystals",
+    "site": "Tech Xplore",
+    "description": "液晶の欠陥を情報の担い手にする研究の紹介。"
+   }
+  },
+  {
+   "label": "NASA、火星ヘリ3機を守る耐熱シールドを製造中",
+   "points": [
+    "2030年に火星へ向かうSkyFall",
+    "直径2.65mのエアロシェル",
+    "新材料MERINOを使用"
+   ],
+   "details": [
+    "NASAエイムズが熱防護システムを統合している。",
+    "前面にはC-PICA、背面にはMERINOを使う。"
+   ],
+   "url": "https://science.nasa.gov/blogs/mars/2026/12/29/nasa-builds-skyfall-missions-heat-shield/",
+   "lines": [
+    {
+     "say": "NASAは、二千三十年に火星へ向かう三機のヘリコプターを守る、耐熱シールドの製造を進めています。",
+     "show": "NASA、火星ヘリ3機用の耐熱シールドを製造中"
+    },
+    {
+     "say": "直径二点六五メートルの殻に新材料を組み込み、工程と費用の削減も見込まれています。",
+     "show": "直径2.65mの殻に新材料を統合"
+    }
+   ],
+   "link": {
+    "url": "https://science.nasa.gov/blogs/mars/2026/12/29/nasa-builds-skyfall-missions-heat-shield/",
+    "title": "NASA Builds SkyFall Mission Heat Shield",
+    "site": "NASA Science",
+    "description": "SkyFallの熱防護システム製造を伝える公式記事。"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "伸ばしても抵抗が変わらない電極は、柔らかい基板の上で測る研究にも、発想のヒントになりそうです。",
+   "show": "伸びても抵抗が変わらない電極は測定研究にもヒントになりそう"
+  },
+  {
+   "say": "今日のラディはここまでです。よい一日をお過ごしください。",
+   "show": "今日のラディはここまでです。よい一日を。"
+  }
+ ],
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 7.253,
+   "show": "おはようございます、ラディです。12月30日（水）のニュースです。",
+   "part": 0
+  },
+  {
+   "start": 7.503,
+   "end": 12.878,
+   "show": "材料と宇宙の話題を4本紹介します。",
+   "part": 0
+  },
+  {
+   "start": 13.928,
+   "end": 22.043,
+   "show": "真空で金属薄膜を蒸着できる伸びるゲルを開発",
+   "part": 1
+  },
+  {
+   "start": 22.293,
+   "end": 30.188,
+   "show": "金電極は3倍伸びても抵抗がほぼ不変",
+   "part": 1
+  },
+  {
+   "start": 31.238,
+   "end": 39.365,
+   "show": "層状超伝導体が40 T超でも超伝導を維持",
+   "part": 2
+  },
+  {
+   "start": 39.615,
+   "end": 46.604,
+   "show": "パウリ限界の8倍超",
+   "part": 2
+  },
+  {
+   "start": 47.654,
+   "end": 56.652,
+   "show": "液晶の欠陥のつながり方で情報を表す仕組み",
+   "part": 3
+  },
+  {
+   "start": 56.902,
+   "end": 63.949,
+   "show": "100か所で約4.6兆通り、数秒で書き換え可能",
+   "part": 3
+  },
+  {
+   "start": 64.999,
+   "end": 72.453,
+   "show": "NASA、火星ヘリ3機用の耐熱シールドを製造中",
+   "part": 4
+  },
+  {
+   "start": 72.703,
+   "end": 79.599,
+   "show": "直径2.65mの殻に新材料を統合",
+   "part": 4
+  },
+  {
+   "start": 80.649,
+   "end": 88.103,
+   "show": "伸びても抵抗が変わらない電極は測定研究にもヒントになりそう",
+   "part": 5
+  },
+  {
+   "start": 88.353,
+   "end": 91.975,
+   "show": "今日のラディはここまでです。よい一日を。",
+   "part": 5
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 12.878
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 13.928,
+   "end": 30.188
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 31.238,
+   "end": 46.604
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 47.654,
+   "end": 63.949
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 64.999,
+   "end": 79.599
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 80.649,
+   "end": 91.975
+  }
+ ],
+ "seconds": 93.48,
+ "made_at": "2026-12-30T05:32:41"
+}
