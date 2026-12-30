@@ -1,0 +1,263 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2026-12-31",
+ "lang": "ja",
+ "highlight": 0,
+ "title": "薄膜の色調整と、光で反転するスピン",
+ "opening": [
+  {
+   "say": "おはようございます、ラディです。十二月三十一日、木曜日、大みそかの朝のサイエンスニュースです。",
+   "show": "おはようございます、ラディです。12月31日（木）大みそかの朝です。"
+  },
+  {
+   "say": "今日はペロブスカイトはくまく、光で反転するスピン、宇宙ステーションと新粒子をお伝えします。",
+   "show": "薄膜・スピン・ISS・新粒子の4本です。"
+  }
+ ],
+ "news": [
+  {
+   "label": "ペロブスカイト薄膜、バンドギャップを連続調整",
+   "points": [
+    "PLD法で単一工程成長",
+    "バンドギャップ1.60〜2.35 eV",
+    "光検出器のオンオフ比2×10^4"
+   ],
+   "details": [
+    "単一原料のパルスレーザー堆積で、純相で配向したMAPb(IxBr1−x)3合金薄膜をSrTiO3基板上に作製した。",
+    "ヨウ素リッチではPbI2中間相を経て、臭素リッチでは直接結晶化するなど、ハロゲン組成で相形成の進み方が変わる。",
+    "MAPbI2Br素子は可視光で広く応答し、2 Vバイアスで暗電流5.37 nAを示した。"
+   ],
+   "url": "https://pubs.acs.org/aaembp/article-abstract/doi/10.1021/acsaelm.6c02272/5503130/Halogen-Driven-Phase-Transformation-and-Bandgap?redirectedFrom=fulltext",
+   "lines": [
+    {
+     "say": "一つ目はペロブスカイトはくまくです。レーザーで一度に作る方法で、ヨウ素と臭素の割合を変え、光を感じる範囲を調整できました。",
+     "show": "ペロブスカイト薄膜をPLDで単一工程成長"
+    },
+    {
+     "say": "バンドギャップは一点六から二点三五エレクトロンボルトまで連続的に変えられ、光検出器では二万倍のオンオフ比が得られています。",
+     "show": "バンドギャップ1.60〜2.35 eV、オンオフ比2×10^4"
+    }
+   ],
+   "link": {
+    "url": "https://pubs.acs.org/aaembp/article-abstract/doi/10.1021/acsaelm.6c02272/5503130/Halogen-Driven-Phase-Transformation-and-Bandgap?redirectedFrom=fulltext",
+    "title": "Halogen-Driven Phase Transformation and Bandgap Engineering of MAPb(IxBr1−x)3 Alloy Films Grown by Single-Step Pulsed Laser Deposition",
+    "site": "ACS Applied Electronic Materials",
+    "description": "単一工程PLDでペロブスカイト合金薄膜を作り、バンドギャップを1.60〜2.35 eVまで連続調整した研究。"
+   }
+  },
+  {
+   "label": "光のパルスで電子スピンを反転",
+   "points": [
+    "磁場なしでスピン制御",
+    "トポロジカル絶縁体表面を利用",
+    "従来の電子クロックの約1000倍"
+   ],
+   "details": [
+    "レーゲンスブルク大学のチームが、非磁性材料の表面で光の電場により電子スピンの向きを制御した。",
+    "運動とスピンが結び付いた表面状態を使い、スピン偏極電流を生成・反転できる。",
+    "成果はNature Photonicsに掲載された。"
+   ],
+   "url": "https://phys.org/news/2026-12-pulse-reverses-electron-alignment-magnetic.html",
+   "lines": [
+    {
+     "say": "二つ目は光でスピンを操る研究です。磁石ではない材料の表面で、光のパルスが電子の小さな磁石の向きを一瞬で反転させました。",
+     "show": "光パルスで電子スピンを反転（Nature Photonics）"
+    },
+    {
+     "say": "電子の進む向きとスピンが結び付く性質を使い、通常の電子回路の千倍ほどの速さで情報処理できる可能性が示されています。",
+     "show": "従来の電子クロックの約1000倍の速さ"
+    }
+   ],
+   "link": {
+    "url": "https://phys.org/news/2026-12-pulse-reverses-electron-alignment-magnetic.html",
+    "title": "A pulse of light reverses electron spin alignment without relying on a magnetic field",
+    "site": "Phys.org",
+    "description": "トポロジカル絶縁体表面で光の電場によりスピン偏極電流を生成・反転した研究の紹介。"
+   }
+  },
+  {
+   "label": "ISSの冷却ポンプ交換が完了",
+   "points": [
+    "12月21日に故障したポンプを交換",
+    "船外活動は6時間27分",
+    "冷却ループ2系統が復旧"
+   ],
+   "details": [
+    "米国とカナダの宇宙飛行士2人が3回目の船外活動で新しい冷却ポンプを設置した。",
+    "NASAによるとポンプは稼働し、初期確認も良好で、止めていた非必須システムを順次戻す。",
+    "乗員7人は安全で、もう一方の冷却ループは正常に動いていた。"
+   ],
+   "url": "https://phys.org/news/2026-12-astronauts-successfully-cooling-iss-nasa.html",
+   "lines": [
+    {
+     "say": "三つ目は国際宇宙ステーションです。故障していた冷却ポンプの交換が終わり、二つの冷却系統がどちらも動く状態に戻りました。",
+     "show": "ISS冷却ポンプ交換が完了、2系統復旧"
+    },
+    {
+     "say": "船外活動は六時間二十七分に及ぶ今週三回目の作業で、止めていた機器も順に再開していく予定だとNASAが伝えています。",
+     "show": "船外活動6時間27分、今週3回目"
+    }
+   ],
+   "link": {
+    "url": "https://phys.org/news/2026-12-astronauts-successfully-cooling-iss-nasa.html",
+    "title": "Astronauts successfully replace cooling pump on ISS: NASA",
+    "site": "Phys.org",
+    "description": "ISSで故障した冷却ポンプを宇宙飛行士が交換し、2系統の冷却が復旧したというNASA発表の報道。"
+   }
+  },
+  {
+   "label": "チャームクォークだけの新粒子ファミリー",
+   "points": [
+    "全チャーム・テトラクォーク3状態",
+    "X(6600)・X(6900)・X(7100)",
+    "Science Advancesに掲載"
+   ],
+   "details": [
+    "CMS実験が従来の約4倍のJ/ψ対データを解析し、3つの構造を5標準偏差超で確立した。",
+    "3状態は量子干渉を示し、同じスピンと対称性を持つ一つのファミリーと考えられる。",
+    "内部構造が2つのクォーク対か、2つのハドロンの分子かはまだ不明である。"
+   ],
+   "url": "https://phys.org/news/2026-12-family-exotic-particles-charm-quarks.html",
+   "lines": [
+    {
+     "say": "四つ目は新粒子です。チャームクォークとその反粒子だけからなる珍しい粒子が、三つの状態の家族として確かめられました。",
+     "show": "全チャーム・テトラクォーク3状態を確認"
+    },
+    {
+     "say": "内部でクォークがどう結び付いているかはまだ謎で、物質の組み立て方を理解する手がかりになると期待されています。",
+     "show": "内部構造は未解明、強い力の理解へ"
+    }
+   ],
+   "link": {
+    "url": "https://phys.org/news/2026-12-family-exotic-particles-charm-quarks.html",
+    "title": "A new family of exotic particles made entirely of charm quarks",
+    "site": "Phys.org",
+    "description": "CMS実験が全チャーム・テトラクォークの3状態からなるファミリーを確立した研究の紹介。"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "はくまくの組成を変えて感じる光の色を選べるようになると、太陽電池やセンサーの設計の幅が広がりそうですね。",
+   "show": "薄膜の組成で感じる光を選べる時代へ"
+  },
+  {
+   "say": "今年最後のラディでした。よいお年をお迎えください。また来年お会いしましょう。",
+   "show": "今年最後の放送でした。よいお年を。"
+  }
+ ],
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 8.03,
+   "show": "おはようございます、ラディです。12月31日（木）大みそかの朝です。",
+   "part": 0
+  },
+  {
+   "start": 8.28,
+   "end": 14.828,
+   "show": "薄膜・スピン・ISS・新粒子の4本です。",
+   "part": 0
+  },
+  {
+   "start": 15.878,
+   "end": 25.712,
+   "show": "ペロブスカイト薄膜をPLDで単一工程成長",
+   "part": 1
+  },
+  {
+   "start": 25.962,
+   "end": 35.053,
+   "show": "バンドギャップ1.60〜2.35 eV、オンオフ比2×10^4",
+   "part": 1
+  },
+  {
+   "start": 36.103,
+   "end": 46.436,
+   "show": "光パルスで電子スピンを反転（Nature Photonics）",
+   "part": 2
+  },
+  {
+   "start": 46.686,
+   "end": 55.765,
+   "show": "従来の電子クロックの約1000倍の速さ",
+   "part": 2
+  },
+  {
+   "start": 56.815,
+   "end": 66.277,
+   "show": "ISS冷却ポンプ交換が完了、2系統復旧",
+   "part": 3
+  },
+  {
+   "start": 66.527,
+   "end": 75.687,
+   "show": "船外活動6時間27分、今週3回目",
+   "part": 3
+  },
+  {
+   "start": 76.737,
+   "end": 85.619,
+   "show": "全チャーム・テトラクォーク3状態を確認",
+   "part": 4
+  },
+  {
+   "start": 85.869,
+   "end": 93.508,
+   "show": "内部構造は未解明、強い力の理解へ",
+   "part": 4
+  },
+  {
+   "start": 94.558,
+   "end": 102.604,
+   "show": "薄膜の組成で感じる光を選べる時代へ",
+   "part": 5
+  },
+  {
+   "start": 102.854,
+   "end": 108.473,
+   "show": "今年最後の放送でした。よいお年を。",
+   "part": 5
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 14.828
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 15.878,
+   "end": 35.053
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 36.103,
+   "end": 55.765
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 56.815,
+   "end": 75.687
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 76.737,
+   "end": 93.508
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 94.558,
+   "end": 108.473
+  }
+ ],
+ "seconds": 109.97,
+ "made_at": "2026-12-31T05:32:31"
+}
