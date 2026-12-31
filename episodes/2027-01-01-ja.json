@@ -1,0 +1,263 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2027-01-01",
+ "lang": "ja",
+ "highlight": 0,
+ "title": "層状超伝導と底なし溝、元日の科学",
+ "opening": [
+  {
+   "say": "おはようございます、ラディです。二千二十七年一月一日、金曜日の朝です。",
+   "show": "おはようございます、ラディです。2027年1月1日・金曜日"
+  },
+  {
+   "say": "新年最初の放送は、材料と物理、そして宇宙から四本をお届けします。",
+   "show": "材料・物理・宇宙から4本"
+  }
+ ],
+ "news": [
+  {
+   "label": "層状超伝導体、40テスラ超でも壊れない",
+   "points": [
+    "Ba6Ta11S28の層状結晶",
+    "面内臨界磁場は40 T超",
+    "パウリ限界の8倍超"
+   ],
+   "details": [
+    "北京大学などのチームは、二硫化タンタルの超伝導層とBa3TaS5層が繰り返す単結晶を作製しました。",
+    "層内と層間の電気抵抗を分けて測り、電子対が有限の運動量を持つ状態の証拠を得たとしています。",
+    "論文はPhysical Review Lettersに掲載されました。"
+   ],
+   "url": "https://phys.org/news/2026-12-layered-superconductor-extreme-magnetic-fields.html",
+   "lines": [
+    {
+     "say": "まず材料です。層状に積み重なった超伝導体が、層に平行な四十テスラを超える磁場でも超伝導を保ちました。",
+     "show": "層状超伝導体が40 T超の面内磁場でも超伝導を維持"
+    },
+    {
+     "say": "これは理論的な目安、パウリ限界の八倍を超え、電子対が運動量を持つ珍しい状態の証拠とみられています。",
+     "show": "パウリ限界の8倍超・有限運動量ペアリングの証拠"
+    }
+   ],
+   "link": {
+    "url": "https://phys.org/news/2026-12-layered-superconductor-extreme-magnetic-fields.html",
+    "title": "Layered superconductor withstands extreme magnetic fields",
+    "site": "Phys.org",
+    "description": "層状超伝導体Ba6Ta11S28が40 T超の面内磁場でも超伝導を保ち、パウリ限界の8倍を超えたと報告する記事です。"
+   }
+  },
+  {
+   "label": "凍る材料の「底なし溝」を追跡",
+   "points": [
+    "溝は幅の約5000倍の深さでも開いたまま",
+    "固液境界を鋭い線として計算",
+    "半導体結晶の品質に関係"
+   ],
+   "details": [
+    "国立台湾大学の研究者は、固液境界をぼかさず鋭い線として扱うモデルを開発しました。",
+    "溝は極端に細くなっても液体でつながっており、見かけ上「底なし」に見える理由を示唆します。",
+    "不純物の分布を通じて、鋳造金属や半導体結晶の品質に関わります。"
+   ],
+   "url": "https://phys.org/news/2026-12-deep-bottomless-grooves-materials.html",
+   "lines": [
+    {
+     "say": "金属合金が凍るとき、固体の間にできる細い溝を、新しい計算モデルが幅のおよそ五千倍の深さまで追跡しました。",
+     "show": "凍結時の溝を幅の約5000倍の深さまで追跡"
+    },
+    {
+     "say": "溝は見えなくなるほど細くなっても液体でつながり、不純物の広がりや半導体結晶の品質を左右する可能性があります。",
+     "show": "細くなっても液体で接続・不純物分布に影響"
+    }
+   ],
+   "link": {
+    "url": "https://phys.org/news/2026-12-deep-bottomless-grooves-materials.html",
+    "title": "How deep can it go? New model follows 'bottomless' grooves in freezing materials",
+    "site": "Phys.org",
+    "description": "材料が凍る際に生じる深い溝を新しい計算モデルで追跡し、半導体結晶などの品質との関係を論じる記事です。"
+   }
+  },
+  {
+   "label": "太陽ニュートリノ、アルゴン吸収の初証拠",
+   "points": [
+    "DEAP-3600で候補6件",
+    "背景の予想は1件未満",
+    "低エネルギーニュートリノ観測へ"
+   ],
+   "details": [
+    "DEAP共同研究は、2016年から2020年に集めた800日を超えるデータを解析しました。",
+    "電子ニュートリノがアルゴン40に吸収され、励起したカリウム40と電子を生む反応の候補が6件見つかりました。",
+    "相互作用の大きさの推定にはまだ大きな不確かさがあり、追試が必要です。"
+   ],
+   "url": "https://phys.org/news/2026-12-evidence-solar-neutrino-absorption-argon.html?deviceType=mobile",
+   "lines": [
+    {
+     "say": "暗黒物質を探す検出器で、太陽から来た電子ニュートリノがアルゴンに吸収される候補が六件見つかりました。",
+     "show": "太陽ニュートリノのアルゴン吸収候補6件"
+    },
+    {
+     "say": "背景だけなら一件未満と予想されるため、液体アルゴンで低エネルギーのニュートリノを捉える初証拠とされています。",
+     "show": "背景予想は1件未満・液体アルゴン観測の初証拠"
+    }
+   ],
+   "link": {
+    "url": "https://phys.org/news/2026-12-evidence-solar-neutrino-absorption-argon.html?deviceType=mobile",
+    "title": "Experiment finds first evidence of solar neutrino absorption on argon",
+    "site": "Phys.org",
+    "description": "DEAP-3600検出器で太陽ニュートリノがアルゴンに吸収される候補6件が見つかったことを伝える記事です。"
+   }
+  },
+  {
+   "label": "アルテミスIII、燃料試験へ射点へ",
+   "points": [
+    "SLS短縮構成が39Bへ移動",
+    "再設計した燃料充填金具を試験",
+    "4人が地球低軌道でドッキング実証へ"
+   ],
+   "details": [
+    "2026年12月28日、コアステージと双子の固体ロケットブースターからなる短縮構成が発射複合施設39Bへ移動しました。",
+    "燃料充填試験では、再設計した推進剤充填用金具とカウントダウン手順を評価します。",
+    "アルテミスIIIでは4人の宇宙飛行士が地球低軌道で商業着陸機の試験機とのランデブーとドッキングを実証する計画です。"
+   ],
+   "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+   "lines": [
+    {
+     "say": "宇宙では、ナサのアルテミス・スリーのロケットが、燃料充填試験に向けてフロリダの発射台へ移動しました。",
+     "show": "NASAアルテミスIII、燃料試験へ発射台へ移動"
+    },
+    {
+     "say": "今回は中核段とブースターだけの構成で、再設計した燃料まわりの金具と、打ち上げまでの手順を確かめます。",
+     "show": "コアステージ＋ブースター構成で充填金具を試験"
+    }
+   ],
+   "link": {
+    "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+    "title": "Artemis III SLS Short Stack Rolls Out",
+    "site": "NASA",
+    "description": "アルテミスIIIのSLS短縮構成が発射台へ移動し、燃料充填試験に備える様子を伝えるNASAの記事です。"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "層の方向で電気抵抗がどう変わるかまで測った点が、層状材料の研究らしくて注目です。",
+   "show": "層内・層間の抵抗測定まで行った点に注目"
+  },
+  {
+   "say": "それでは、よい元日をお過ごしください。ラディでした。",
+   "show": "よい元日を。ラディでした。"
+  }
+ ],
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 6.672,
+   "show": "おはようございます、ラディです。2027年1月1日・金曜日",
+   "part": 0
+  },
+  {
+   "start": 6.922,
+   "end": 12.657,
+   "show": "材料・物理・宇宙から4本",
+   "part": 0
+  },
+  {
+   "start": 13.707,
+   "end": 22.055,
+   "show": "層状超伝導体が40 T超の面内磁場でも超伝導を維持",
+   "part": 1
+  },
+  {
+   "start": 22.305,
+   "end": 30.467,
+   "show": "パウリ限界の8倍超・有限運動量ペアリングの証拠",
+   "part": 1
+  },
+  {
+   "start": 31.517,
+   "end": 40.689,
+   "show": "凍結時の溝を幅の約5000倍の深さまで追跡",
+   "part": 2
+  },
+  {
+   "start": 40.939,
+   "end": 49.507,
+   "show": "細くなっても液体で接続・不純物分布に影響",
+   "part": 2
+  },
+  {
+   "start": 50.557,
+   "end": 58.173,
+   "show": "太陽ニュートリノのアルゴン吸収候補6件",
+   "part": 3
+  },
+  {
+   "start": 58.423,
+   "end": 66.271,
+   "show": "背景予想は1件未満・液体アルゴン観測の初証拠",
+   "part": 3
+  },
+  {
+   "start": 67.321,
+   "end": 75.158,
+   "show": "NASAアルテミスIII、燃料試験へ発射台へ移動",
+   "part": 4
+  },
+  {
+   "start": 75.408,
+   "end": 83.384,
+   "show": "コアステージ＋ブースター構成で充填金具を試験",
+   "part": 4
+  },
+  {
+   "start": 84.434,
+   "end": 91.133,
+   "show": "層内・層間の抵抗測定まで行った点に注目",
+   "part": 5
+  },
+  {
+   "start": 91.383,
+   "end": 94.97,
+   "show": "よい元日を。ラディでした。",
+   "part": 5
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 12.657
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 13.707,
+   "end": 30.467
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 31.517,
+   "end": 49.507
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 50.557,
+   "end": 66.271
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 67.321,
+   "end": 83.384
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 84.434,
+   "end": 94.97
+  }
+ ],
+ "seconds": 96.47,
+ "made_at": "2026-12-31T20:31:18"
+}
