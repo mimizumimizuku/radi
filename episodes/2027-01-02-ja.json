@@ -1,0 +1,262 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2027-01-02",
+ "lang": "ja",
+ "highlight": 0,
+ "title": "光で変わる材料と、月へ向かう新年",
+ "opening": [
+  {
+   "say": "おはようございます、ラディです。二千二十七年一月二日、土曜日の朝のサイエンスニュースをお届けします。",
+   "show": "おはようございます、ラディです。2027年1月2日（土）のニュースです。"
+  },
+  {
+   "say": "今日は、光で変形の仕方が変わる半導体や、電気を通さない粒子で光るエルイーディーなど、四つの話題です。",
+   "show": "光で変わる半導体、絶縁体LEDなど4件です。"
+  }
+ ],
+ "news": [
+  {
+   "label": "紫の光で変形モードが切り替わる酸化亜鉛",
+   "points": [
+    "405nmの紫色光で降伏応力49→105MPa",
+    "すべり面が底面から柱面へ90°転換",
+    "大阪大・名古屋大・清華大、Advanced Materials"
+   ],
+   "details": [
+    "酸化亜鉛結晶は暗所では底面すべりで変形するが、405nmの紫色光の下では柱面すべりに切り替わった。",
+    "光で生じた電荷を帯電した転位が捕らえ、動きにくくなるためと提案されている。",
+    "組成を変えずに、作った後から強さと変形の仕方を光で設定できる可能性を示す。"
+   ],
+   "url": "https://www.nanowerk.com/spotlight/spotid=70886.php",
+   "lines": [
+    {
+     "say": "大阪大学などのチームは、酸化亜鉛の結晶に紫色の光を当てると、変形し始める強さが二倍以上になることを示しました。",
+     "show": "ZnOに紫色光で降伏応力が2倍以上に（49→105MPa）"
+    },
+    {
+     "say": "しかも原子の層がすべる向きが九十度変わり、光が材料の変形の仕方そのものを切り替えていました。",
+     "show": "すべり面が90°転換。光で変形モードを制御"
+    }
+   ],
+   "link": {
+    "url": "https://www.nanowerk.com/spotlight/spotid=70886.php",
+    "title": "Violet light can program how a semiconductor crystal deforms",
+    "site": "Nanowerk",
+    "description": "紫色光で酸化亜鉛結晶が2倍以上強くなり、すべり面が切り替わることを紹介。Advanced Materials掲載の大阪大などの研究。"
+   }
+  },
+  {
+   "label": "電気を通さないナノ粒子で光る世界初のLED",
+   "points": [
+    "ランタニド添加ナノ粒子を分子アンテナで駆動",
+    "三重項エネルギーの98%以上を伝達",
+    "約5Vで第2近赤外の狭帯域発光、Nature掲載"
+   ],
+   "details": [
+    "ケンブリッジ大学は有機色素9-ACAを粒子表面に付け、電荷を受けて三重項状態からエネルギーを渡す仕組みを作った。",
+    "LnLEDは約5Vで動作し、外部量子効率は0.6%超。医療イメージングや光通信への応用が期待される。"
+   ],
+   "url": "https://sciencedaily.com/releases/2026/12/261222034215.htm",
+   "lines": [
+    {
+     "say": "ケンブリッジ大学は、電気を通さないランタニドのナノ粒子を、分子のアンテナ経由で光らせることに成功しました。",
+     "show": "絶縁体ランタニド粒子を分子アンテナで駆動"
+    },
+    {
+     "say": "エネルギーの九十八パーセント以上が粒子へ渡り、体の深部を見る近赤外の光を出すエルイーディーが生まれました。",
+     "show": "伝達効率98%超。第2近赤外LEDを実現"
+    }
+   ],
+   "link": {
+    "url": "https://sciencedaily.com/releases/2026/12/261222034215.htm",
+    "title": "The “impossible” LED breakthrough that could change everything",
+    "site": "ScienceDaily",
+    "description": "分子アンテナで絶縁性ランタニドナノ粒子を電気駆動する世界初のLEDをNatureに報告したケンブリッジ大の研究紹介。"
+   }
+  },
+  {
+   "label": "磁性トポロジカル絶縁体薄膜の表面に自己組織化する島",
+   "points": [
+    "MnBi2Te4薄膜表面にMnTeとTeが偏析",
+    "MnTe島で90Kと300Kでも電荷閉じ込め",
+    "室温量子閉じ込め、低消費電力素子の候補"
+   ],
+   "details": [
+    "分子線エピタキシーで成長したMnBi2Te4薄膜では、表面最上層にMnTeとTeが強く現れた。",
+    "Mnの供給量を調整するとα相MnTe島が高密度に自己組織化し、室温でも量子閉じ込めが見られた。",
+    "トポロジカル絶縁体と交代磁性体を組み合わせた系として注目される。"
+   ],
+   "url": "https://pubs.acs.org/aanmf6/article/doi/10.1021/acsanm.6c05081/5503966/MnBi2Te4-Surface-Chemical-Segregation-Driven-Self",
+   "lines": [
+    {
+     "say": "磁性を持つトポロジカル絶縁体のはくまくでは、表面に別の化合物の島が自然に並ぶ様子が詳しく調べられました。",
+     "show": "MnBi2Te4薄膜表面にMnTe島が自己組織化"
+    },
+    {
+     "say": "その島は室温でも電荷を閉じ込め、低消費電力で磁場に強い素子への道を開く候補とされています。",
+     "show": "300Kでも量子閉じ込め。低電力素子の候補"
+    }
+   ],
+   "link": {
+    "url": "https://pubs.acs.org/aanmf6/article/doi/10.1021/acsanm.6c05081/5503966/MnBi2Te4-Surface-Chemical-Segregation-Driven-Self",
+    "title": "MnBi2Te4 Surface Chemical Segregation-Driven Self-Assembly of MnTe Nanostructures",
+    "site": "ACS Applied Nano Materials",
+    "description": "MnBi2Te4薄膜表面の偏析で自己組織化するMnTeナノ構造と、室温での量子閉じ込めを報告した2027年1月1日の論文。"
+   }
+  },
+  {
+   "label": "NASA授権法成立、月面基地とISS2032年まで",
+   "points": [
+    "2027年度に260.7億ドルを授権",
+    "月面基地の詳細計画を120日以内に提出",
+    "ISS運用を2030年から2032年へ延長"
+   ],
+   "details": [
+    "NASA授権法2026は12月30日に署名され、2027年度予算の枠組みを示した。",
+    "月面アウトポストの候補地や段階的建設計画を議会へ提出することが求められる。",
+    "国際参加の機会も検討するよう指示されている。"
+   ],
+   "url": "https://www.thehindubusinessline.com/news/science/trump-signs-26-billion-nasa-authorisation-law/article71880004.ece",
+   "lines": [
+    {
+     "say": "アメリカでは、ナサに二百六十億ドル余りを授権する法律が成立し、月面に恒常的な拠点を作る方針が示されました。",
+     "show": "NASA授権法成立。2027年度260.7億ドル"
+    },
+    {
+     "say": "国際宇宙ステーションの運用も二千三十二年まで延ばされ、月への計画は百二十日以内に具体化されます。",
+     "show": "ISSは2032年まで。月面基地計画は120日以内"
+    }
+   ],
+   "link": {
+    "url": "https://www.thehindubusinessline.com/news/science/trump-signs-26-billion-nasa-authorisation-law/article71880004.ece",
+    "title": "Trump signs $26 billion NASA authorisation law",
+    "site": "The Hindu BusinessLine",
+    "description": "NASAに260.7億ドルを授権し、月面基地計画とISSの2032年までの延長を定めた法律の成立を報じる2027年1月1日の記事。"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "光で材料の壊れ方まで選べるなら、加工と使用で求める性質を切り替える設計が現実味を帯びてきますね。",
+   "show": "光で変形を選べる設計に注目です。"
+  },
+  {
+   "say": "それでは、良い土曜日を。ラディでした。",
+   "show": "良い土曜日を。ラディでした。"
+  }
+ ],
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 8.193,
+   "show": "おはようございます、ラディです。2027年1月2日（土）のニュースです。",
+   "part": 0
+  },
+  {
+   "start": 8.443,
+   "end": 16.465,
+   "show": "光で変わる半導体、絶縁体LEDなど4件です。",
+   "part": 0
+  },
+  {
+   "start": 17.515,
+   "end": 26.873,
+   "show": "ZnOに紫色光で降伏応力が2倍以上に（49→105MPa）",
+   "part": 1
+  },
+  {
+   "start": 27.123,
+   "end": 34.089,
+   "show": "すべり面が90°転換。光で変形モードを制御",
+   "part": 1
+  },
+  {
+   "start": 35.139,
+   "end": 43.138,
+   "show": "絶縁体ランタニド粒子を分子アンテナで駆動",
+   "part": 2
+  },
+  {
+   "start": 43.388,
+   "end": 51.492,
+   "show": "伝達効率98%超。第2近赤外LEDを実現",
+   "part": 2
+  },
+  {
+   "start": 52.542,
+   "end": 60.936,
+   "show": "MnBi2Te4薄膜表面にMnTe島が自己組織化",
+   "part": 3
+  },
+  {
+   "start": 61.186,
+   "end": 68.349,
+   "show": "300Kでも量子閉じ込め。低電力素子の候補",
+   "part": 3
+  },
+  {
+   "start": 69.399,
+   "end": 78.664,
+   "show": "NASA授権法成立。2027年度260.7億ドル",
+   "part": 4
+  },
+  {
+   "start": 78.914,
+   "end": 86.623,
+   "show": "ISSは2032年まで。月面基地計画は120日以内",
+   "part": 4
+  },
+  {
+   "start": 87.673,
+   "end": 95.707,
+   "show": "光で変形を選べる設計に注目です。",
+   "part": 5
+  },
+  {
+   "start": 95.957,
+   "end": 98.604,
+   "show": "良い土曜日を。ラディでした。",
+   "part": 5
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 16.465
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 17.515,
+   "end": 34.089
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 35.139,
+   "end": 51.492
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 52.542,
+   "end": 68.349
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 69.399,
+   "end": 86.623
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 87.673,
+   "end": 98.604
+  }
+ ],
+ "seconds": 100.1,
+ "made_at": "2027-01-02T05:31:21"
+}
