@@ -1,0 +1,259 @@
+{
+ "format": "monoradio/news-1",
+ "date": "2027-01-03",
+ "lang": "ja",
+ "highlight": 0,
+ "title": "一層の薄膜で電子のペアを描く朝",
+ "opening": [
+  {
+   "say": "おはようございます、ラディです。二千二十七年一月三日、日曜日の朝のサイエンスニュースです。",
+   "show": "おはようございます、ラディです。2027年1月3日・日曜日"
+  },
+  {
+   "say": "今日は超伝導のはくまくから、南極の気球望遠鏡まで、四つの話題をお届けします。",
+   "show": "超伝導薄膜から南極の気球望遠鏡まで、4つの話題"
+  }
+ ],
+ "news": [
+  {
+   "label": "一層の鉄系薄膜で電子ペアを原子スケールで描く",
+   "points": [
+    "鉄系超伝導体は結晶一層分の薄さ",
+    "走査型ジョセフソントンネル顕微鏡で地図化",
+    "符号が反転するd波ペアリングを示唆"
+   ],
+   "details": [
+    "北京大学などのチームがScienceに発表しました。電流がほぼゼロになる直線は、電子ペアの信号同士が打ち消し合うためと説明されています。",
+    "銅系超伝導体でも似たパターンが見られ、両者のペアの作り方が近い可能性が示されました。"
+   ],
+   "url": "https://phys.org/news/2026-12-atom-scale-reveal-electrons-pair.html",
+   "lines": [
+    {
+     "say": "まず、結晶一層分の厚さしかない鉄系のはくまくで、超伝導を担う電子のペアを、原子の近くまで細かく描いた研究です。",
+     "show": "結晶1層分の鉄系薄膜で、電子ペアを原子スケールで地図化"
+    },
+    {
+     "say": "針のような探針で測ると、信号が打ち消し合う線が現れ、符号が反転するディー波のペアリングが示されました。",
+     "show": "信号が打ち消し合う線から、符号反転するd波ペアリングを示唆"
+    }
+   ],
+   "link": {
+    "url": "https://phys.org/news/2026-12-atom-scale-reveal-electrons-pair.html",
+    "title": "Atom-scale maps reveal how electrons pair up in a superconductor",
+    "site": "Phys.org",
+    "description": "一層の鉄系超伝導薄膜で電子ペアを原子スケールで地図化し、符号反転するd波ペアリングを示したScience論文の紹介。"
+   }
+  },
+  {
+   "label": "酸化インジウム薄膜トランジスタ、チャネル長300nm",
+   "points": [
+    "表面エネルギーで組み立てるSEDA法",
+    "半導体層2.3nm・絶縁層9.5nm",
+    "オン・オフ比は10の9乗を超える"
+   ],
+   "details": [
+    "清華大学のチームがACS Nanoに発表しました。溶液プロセスで全機能層を作り、短チャネル効果を抑えたとしています。",
+    "インバータやリング発振器も実証され、集積度を高める作り方として提案されています。"
+   ],
+   "url": "https://pubs.acs.org/ancac3/article-abstract/doi/10.1021/acsnano.6c17613/5503984/300-nm-Short-Channel-Indium-Oxide-Thin-Film?redirectedFrom=fulltext",
+   "lines": [
+    {
+     "say": "次に、酸化インジウムのはくまくトランジスタで、電流の通り道の長さを三百ナノメートルまで縮めた報告です。",
+     "show": "酸化インジウム薄膜TFT、チャネル長300nmを実現"
+    },
+    {
+     "say": "半導体の層は二点三ナノメートルと薄く、オンとオフの電流の比は十の九乗を超えたということです。",
+     "show": "半導体層2.3nm、オン・オフ比は10^9超"
+    }
+   ],
+   "link": {
+    "url": "https://pubs.acs.org/ancac3/article-abstract/doi/10.1021/acsnano.6c17613/5503984/300-nm-Short-Channel-Indium-Oxide-Thin-Film?redirectedFrom=fulltext",
+    "title": "300 nm Short-Channel Indium Oxide Thin-Film Transistors Fabricated via Surface Energy-Directed Assembly",
+    "site": "ACS Nano",
+    "description": "表面エネルギー誘導アセンブリで、チャネル長300nmの溶液プロセス酸化物薄膜トランジスタを作製した論文。"
+   }
+  },
+  {
+   "label": "ラシュバ量子ワイヤでスピンを選り分ける仕組み",
+   "points": [
+    "非共線的なスピン状態が鍵",
+    "磁性やらせん構造なしでも選択性",
+    "スピン選択性は最大で約10%"
+   ],
+   "details": [
+    "イタリアの研究チームがNano Lettersに発表しました。谷や副格子などの自由度を加えることで、スピンの向きのずれを設計できるとしています。",
+    "半導体量子ワイヤや酸化物ナノワイヤへの応用が想定されています。"
+   ],
+   "url": "https://pubs.acs.org/nalefd/article/doi/10.1021/acs.nanolett.6c05868/5504082/Spin-Selectivity-Induced-by-Noncollinear-Spins-in?searchresult=1",
+   "lines": [
+    {
+     "say": "三つ目は、細い量子ワイヤの中で、電子のスピンの向きを選り分ける新しい仕組みを示した理論の研究です。",
+     "show": "量子ワイヤでスピンを選り分ける仕組みを提案"
+    },
+    {
+     "say": "スピンの向きがそろわない状態を設計すれば、磁石やらせん構造がなくても、最大でおよそ一割の選択性が得られるそうです。",
+     "show": "非共線スピンの設計で、スピン選択性は最大約10%"
+    }
+   ],
+   "link": {
+    "url": "https://pubs.acs.org/nalefd/article/doi/10.1021/acs.nanolett.6c05868/5504082/Spin-Selectivity-Induced-by-Noncollinear-Spins-in?searchresult=1",
+    "title": "Spin Selectivity Induced by Noncollinear Spins in Rashba Wires",
+    "site": "Nano Letters",
+    "description": "ラシュバ量子ワイヤの非共線スピン状態により、時間反転対称性を保ったままスピン選択輸送が得られることを示した論文。"
+   }
+  },
+  {
+   "label": "NASAのEXCITE、南極の気球飛行を完了",
+   "points": [
+    "系外惑星の大気を調べる赤外望遠鏡",
+    "飛行は14日11時間",
+    "気球と装置は無事に着地し回収中"
+   ],
+   "details": [
+    "EXCITEは系外惑星の気候を調べる赤外望遠鏡です。NASAによると、飛行は南極上空で安全に終了しました。",
+    "次のミッションADAPTは、打ち上げの機会を待っていると案内されています。"
+   ],
+   "url": "https://www.nasa.gov/blogs/scientific-balloons/2027/01/02/nasas-excite-completes-antarctic-scientific-balloon-flight/",
+   "lines": [
+    {
+     "say": "最後に宇宙の話題です。系外惑星の大気を調べるNASAの赤外望遠鏡、エキサイトが南極での気球飛行を終えました。",
+     "show": "NASAのEXCITE、南極の気球飛行を完了"
+    },
+    {
+     "say": "飛行は十四日と十一時間に及び、気球と観測装置はどちらも無事に着地して、回収が進められています。",
+     "show": "飛行14日11時間、装置は無事着地し回収中"
+    }
+   ],
+   "link": {
+    "url": "https://www.nasa.gov/blogs/scientific-balloons/2027/01/02/nasas-excite-completes-antarctic-scientific-balloon-flight/",
+    "title": "NASA’s EXCITE Completes Antarctic Scientific Balloon Flight",
+    "site": "NASA",
+    "description": "系外惑星観測用の赤外望遠鏡EXCITEが、14日11時間の南極気球飛行を終え、装置の回収が進められているというNASAの報告。"
+   }
+  }
+ ],
+ "closing": [
+  {
+   "say": "一層のはくまくで電子のペアまで見える時代、測る技術そのものが材料の理解を前に進めていますね。",
+   "show": "一層の薄膜で電子ペアまで見える、測定技術の進歩"
+  },
+  {
+   "say": "それでは、日曜日の朝もよい一日を。ラディでした。",
+   "show": "よい一日を。ラディでした。"
+  }
+ ],
+ "lines_timed": [
+  {
+   "start": 0.6,
+   "end": 7.705,
+   "show": "おはようございます、ラディです。2027年1月3日・日曜日",
+   "part": 0
+  },
+  {
+   "start": 7.955,
+   "end": 14.283,
+   "show": "超伝導薄膜から南極の気球望遠鏡まで、4つの話題",
+   "part": 0
+  },
+  {
+   "start": 15.333,
+   "end": 24.679,
+   "show": "結晶1層分の鉄系薄膜で、電子ペアを原子スケールで地図化",
+   "part": 1
+  },
+  {
+   "start": 24.929,
+   "end": 32.812,
+   "show": "信号が打ち消し合う線から、符号反転するd波ペアリングを示唆",
+   "part": 1
+  },
+  {
+   "start": 33.862,
+   "end": 41.884,
+   "show": "酸化インジウム薄膜TFT、チャネル長300nmを実現",
+   "part": 2
+  },
+  {
+   "start": 42.134,
+   "end": 49.298,
+   "show": "半導体層2.3nm、オン・オフ比は10^9超",
+   "part": 2
+  },
+  {
+   "start": 50.348,
+   "end": 57.871,
+   "show": "量子ワイヤでスピンを選り分ける仕組みを提案",
+   "part": 3
+  },
+  {
+   "start": 58.121,
+   "end": 66.875,
+   "show": "非共線スピンの設計で、スピン選択性は最大約10%",
+   "part": 3
+  },
+  {
+   "start": 67.925,
+   "end": 76.783,
+   "show": "NASAのEXCITE、南極の気球飛行を完了",
+   "part": 4
+  },
+  {
+   "start": 77.033,
+   "end": 84.893,
+   "show": "飛行14日11時間、装置は無事着地し回収中",
+   "part": 4
+  },
+  {
+   "start": 85.943,
+   "end": 93.176,
+   "show": "一層の薄膜で電子ペアまで見える、測定技術の進歩",
+   "part": 5
+  },
+  {
+   "start": 93.426,
+   "end": 97.118,
+   "show": "よい一日を。ラディでした。",
+   "part": 5
+  }
+ ],
+ "segments": [
+  {
+   "kind": "opening",
+   "index": null,
+   "start": 0.6,
+   "end": 14.283
+  },
+  {
+   "kind": "news",
+   "index": 0,
+   "start": 15.333,
+   "end": 32.812
+  },
+  {
+   "kind": "news",
+   "index": 1,
+   "start": 33.862,
+   "end": 49.298
+  },
+  {
+   "kind": "news",
+   "index": 2,
+   "start": 50.348,
+   "end": 66.875
+  },
+  {
+   "kind": "news",
+   "index": 3,
+   "start": 67.925,
+   "end": 84.893
+  },
+  {
+   "kind": "closing",
+   "index": null,
+   "start": 85.943,
+   "end": 97.118
+  }
+ ],
+ "seconds": 98.62,
+ "made_at": "2027-01-03T05:31:27"
+}
